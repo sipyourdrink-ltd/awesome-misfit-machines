@@ -1,37 +1,2252 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Awesome Misfit Machines</title>
-<style>
-*{box-sizing:border-box}body{background:#fcfbf8;color:#192631;font:17px/1.55 system-ui;margin:0 auto;padding:5vh 5vw;max-width:920px}header,article{border-bottom:1px solid #7e878a;padding:18px 0}h1,h2,p{margin:0 0 .6rem}h1{font-size:clamp(2rem,6vw,3.7rem);letter-spacing:-.05em;line-height:1.05}small,summary{font:600 14px/1.6 ui-monospace,monospace}a{color:#005854;text-underline-offset:4px;overflow-wrap:anywhere}a:hover,a:focus-visible{text-decoration-thickness:3px;color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:3px}form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 16px}label{min-width:0;font-weight:600}input,select,button{display:block;width:100%;font:inherit;color:inherit;background:transparent;border:1px solid #657279;border-radius:5px;padding:10px;min-height:46px}button,summary{cursor:pointer}button:hover,button:focus-visible{background:#daeae5}summary{padding:12px 0}article:first-child{padding-top:0}article p{max-width:68ch}#count{margin:20px 0;color:#40525b}footer{padding:32px 0} @media(max-width:620px){form{grid-template-columns:1fr}body{padding-top:12px}h2{font-size:1.16rem}}
-</style>
-<header><small>SIP YOUR DRINK &nbsp; / &nbsp; FIELD GUIDE</small><h1>Awesome Misfit Machines</h1><p>An independent catalog of tools for building software, checking AI systems and running internet radio.</p></header>
-<main><form><label>Find by task<select id=task><option value="">Start here</option></select></label><label>Browse by topic<select id=topic><option value="">All topics</option></select></label><label>Search<input type=search id=q placeholder="Try radio or PDF"></label><label>Collection<select id=mode><option>Selected guides</option><option>Full index</option><option>Experimental</option></select></label></form><details id="story"><summary>What survives when a workflow stops halfway?</summary><p><strong>Documented</strong> · <a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay">Dex</a> — Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage. <a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE">Core license: Sustainable Use 1.0. Source available for reference here.</a></p><p><strong>Lab</strong> · <a href="https://github.com/sipyourdrink-ltd/bernstein/pull/8372">Bernstein #8372 · Studio</a> — A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time. <a href="https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357">Review by Chirag Honnyal</a></p><p>Try this on a disposable workflow. Stop it after the first write, resume it and count the lines. A checkpoint written after a side effect can still leave a window for duplicates.</p></details>
-<details><summary>How we choose</summary>Documented means the project describes the behavior. Tried requires our own run with a revision, platform and result. Lab marks an experiment or proposal. We have not run these projects. License terms are listed separately. Studio means chernistry or sipyourdrink-ltd. We look for a documented starting point, a license and test or build evidence. We reviewed the guides without running the tools. The full index includes unreviewed projects. Search or choose a topic to see all matching projects.</details>
-<p id=count role=status></p><section id=results aria-label=Projects></section><button id=more>Show more</button></main><footer><a href="#">Back to top</a></footer>
-<script>
-const rows=[{"name": "137137137/OpenDisk", "url": "https://github.com/137137137/OpenDisk", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false}, {"name": "aaif-goose/goose", "url": "https://github.com/aaif-goose/goose", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "agent-passport-system/agent-passport-system", "url": "https://github.com/agent-passport-system/agent-passport-system", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "agentrust-io/awesome-ai-governance", "url": "https://github.com/agentrust-io/awesome-ai-governance", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "agentrust-io/ca2a", "url": "https://github.com/agentrust-io/ca2a", "topics": ["AI Agent Protocols & Tooling"], "source": "Stars", "studio": false}, {"name": "agentrust-io/trace-spec", "url": "https://github.com/agentrust-io/trace-spec", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "AgentWorkforce/relay", "url": "https://github.com/AgentWorkforce/relay", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "AIAnytime/Awesome-MCP-Servers", "url": "https://github.com/AIAnytime/Awesome-MCP-Servers", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "airbnb/skipper", "url": "https://github.com/airbnb/skipper", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "ajayvnkt/agent-vcr", "url": "https://github.com/ajayvnkt/agent-vcr", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "alibaba/open-code-review", "url": "https://github.com/alibaba/open-code-review", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "andyrewlee/awesome-agent-orchestrators", "url": "https://github.com/andyrewlee/awesome-agent-orchestrators", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "anomalyco/opencode", "url": "https://github.com/anomalyco/opencode", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "anthropics/claude-code", "url": "https://github.com/anthropics/claude-code", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "anthropics/claude-code-playground", "url": "https://github.com/anthropics/claude-code-playground", "topics": ["AI Agent Protocols & Tooling"], "source": "Stars", "studio": false}, {"name": "anthropics/rattle", "url": "https://github.com/anthropics/rattle", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false, "status": "Unmaintained research preview"}, {"name": "apple/container", "url": "https://github.com/apple/container", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "AzuraCast/AzuraCast", "url": "https://github.com/AzuraCast/AzuraCast", "topics": ["Media"], "source": "Research", "studio": false, "task": "Run a radio station", "note": "Try station management in a live web demo before budgeting for a self-hosted installation. The demo cannot measure your server capacity.", "evidence": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f#readme", "checks": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f/.github/workflows", "license": "AGPL-3.0", "release": null, "updated": "2026-12-18", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "BeehiveInnovations/pal-mcp-server", "url": "https://github.com/BeehiveInnovations/pal-mcp-server", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "BerriAI/litellm", "url": "https://github.com/BerriAI/litellm", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "browser-use/browser-use", "url": "https://github.com/browser-use/browser-use", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "bytedance/deer-flow", "url": "https://github.com/bytedance/deer-flow", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "caddyserver/caddy", "url": "https://github.com/caddyserver/caddy", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "CarnegieHall/linked-data", "url": "https://github.com/CarnegieHall/linked-data", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "cft0808/edict", "url": "https://github.com/cft0808/edict", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "charmbracelet/vhs", "url": "https://github.com/charmbracelet/vhs", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false, "task": "Record a terminal demo", "note": "Render a repeatable CLI walkthrough from a tape file. The renderer needs FFmpeg on the executable path.", "evidence": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a#readme", "checks": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a/.github/workflows", "license": "MIT", "release": "v2.0.1", "updated": "2026-12-16", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "chernistry/brand-impersonation-detector", "url": "https://github.com/chernistry/brand-impersonation-detector", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": true}, {"name": "chernistry/coactivity", "url": "https://github.com/chernistry/coactivity", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": true}, {"name": "chernistry/tigra", "url": "https://github.com/chernistry/tigra", "topics": ["Careers & Networking"], "source": "Stars", "studio": true}, {"name": "chernistry/trilingual-retrieval-bench", "url": "https://github.com/chernistry/trilingual-retrieval-bench", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": true, "task": "Prepare a search corpus", "note": "Check Russian, Hebrew and English queries against known answers. Python 3 validates the fixtures, but scoring requires a separate retrieval engine.", "evidence": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1#readme", "checks": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1/.github/workflows", "license": "Apache-2.0", "release": null, "updated": "2026-12-18", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "CISOfy/lynis", "url": "https://github.com/CISOfy/lynis", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "cline/cline", "url": "https://github.com/cline/cline", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "codebox/old-time-radio", "url": "https://github.com/codebox/old-time-radio", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "ComposioHQ/composio", "url": "https://github.com/ComposioHQ/composio", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "copperheadhq/copperhead", "url": "https://github.com/copperheadhq/copperhead", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "cosai-oasis/ws1-supply-chain", "url": "https://github.com/cosai-oasis/ws1-supply-chain", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "cosai-oasis/ws4-secure-design-agentic-systems", "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "D4Vinci/Scrapling", "url": "https://github.com/D4Vinci/Scrapling", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "danielrosehill/Claude-Israel", "url": "https://github.com/danielrosehill/Claude-Israel", "topics": ["AI Agent Protocols & Tooling"], "source": "Stars", "studio": false}, {"name": "deepspeedai/DeepSpeed", "url": "https://github.com/deepspeedai/DeepSpeed", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "dehy/heron-broadcaster", "url": "https://github.com/dehy/heron-broadcaster", "topics": ["Media"], "source": "Research", "studio": false, "task": "Run a radio station", "note": "Experiment with weekly music rotations and crossfades on Linux using Docker Compose. The maintainers describe it as early development.", "evidence": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7#readme", "checks": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7/.github/workflows", "license": "AGPL-3.0", "release": "v0.4.0", "updated": "2026-12-18", "stage": "Experimental", "evidenceLevel": "Lab"}, {"name": "docling-project/docling", "url": "https://github.com/docling-project/docling", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false, "task": "Prepare a search corpus", "note": "Convert a PDF to Markdown from the CLI to inspect reading order before indexing. Use Python 3.10 or newer.", "evidence": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7#readme", "checks": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7/.github/workflows", "license": "MIT", "release": "v2.159.1", "updated": "2026-12-19", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "dpaleka/consistency-forecasting", "url": "https://github.com/dpaleka/consistency-forecasting", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "drduh/macOS-Security-and-Privacy-Guide", "url": "https://github.com/drduh/macOS-Security-and-Privacy-Guide", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "dtcooper/crazyarms", "url": "https://github.com/dtcooper/crazyarms", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "dtcooper/tomato", "url": "https://github.com/dtcooper/tomato", "topics": ["Media"], "source": "Research", "studio": false, "task": "Run a radio station", "note": "Test playout at an event with intermittent connectivity. The desktop client supports interruptions and still needs a Django server for setup.", "evidence": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d#readme", "checks": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d/.github/workflows", "license": "MIT", "release": "v0.14.4", "updated": "2026-09-17", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "dzoey/RecordCheck78", "url": "https://github.com/dzoey/RecordCheck78", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "earendil-works/pi", "url": "https://github.com/earendil-works/pi", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "eugene1g/agent-safehouse", "url": "https://github.com/eugene1g/agent-safehouse", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "Eugeny/tabby", "url": "https://github.com/Eugeny/tabby", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "firecrawl/firecrawl", "url": "https://github.com/firecrawl/firecrawl", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "fractaledmind/acidic_job", "url": "https://github.com/fractaledmind/acidic_job", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "ggerganov/ggwave", "url": "https://github.com/ggerganov/ggwave", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "ggml-org/llama.cpp", "url": "https://github.com/ggml-org/llama.cpp", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "github/spec-kit", "url": "https://github.com/github/spec-kit", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "google-gemini/gemini-cli", "url": "https://github.com/google-gemini/gemini-cli", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "gravitl/netmaker", "url": "https://github.com/gravitl/netmaker", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "GyulyVGC/sniffnet", "url": "https://github.com/GyulyVGC/sniffnet", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "hashicorp/terraform", "url": "https://github.com/hashicorp/terraform", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "Helicone/helicone", "url": "https://github.com/Helicone/helicone", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "helrond/staticAid", "url": "https://github.com/helrond/staticAid", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "hiyouga/LlamaFactory", "url": "https://github.com/hiyouga/LlamaFactory", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "huggingface/transformers", "url": "https://github.com/huggingface/transformers", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "imran-siddique/Architecting-at-Scale", "url": "https://github.com/imran-siddique/Architecting-at-Scale", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false}, {"name": "infiniflow/ragflow", "url": "https://github.com/infiniflow/ragflow", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "Infisical/infisical", "url": "https://github.com/Infisical/infisical", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "Itshardtofindagoodname/Tornedo", "url": "https://github.com/Itshardtofindagoodname/Tornedo", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false}, {"name": "Jtekkk/spun-on-wax", "url": "https://github.com/Jtekkk/spun-on-wax", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "juantoledo/shortwave-atlas", "url": "https://github.com/juantoledo/shortwave-atlas", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "kobomarun/flowlite-mcp-bridge", "url": "https://github.com/kobomarun/flowlite-mcp-bridge", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "kubeshark/kubeshark", "url": "https://github.com/kubeshark/kubeshark", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "langchain-ai/langgraph", "url": "https://github.com/langchain-ai/langgraph", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "langfuse/langfuse", "url": "https://github.com/langfuse/langfuse", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "lirantal/awesome-opensource-israel", "url": "https://github.com/lirantal/awesome-opensource-israel", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "louislam/uptime-kuma", "url": "https://github.com/louislam/uptime-kuma", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false, "task": "Monitor a service", "note": "Set an HTTP monitor with a notification channel using Docker Compose. A successful response alone cannot verify a checkout.", "evidence": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3#readme", "checks": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3/.github/workflows", "license": "MIT", "release": "2.5.13", "updated": "2026-12-19", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "makeplane/plane", "url": "https://github.com/makeplane/plane", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "Max070/cellgraph", "url": "https://github.com/Max070/cellgraph", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "mem0ai/mem0", "url": "https://github.com/mem0ai/mem0", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "MengTo/threeui", "url": "https://github.com/MengTo/threeui", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false}, {"name": "MicheleNuijten/statcheck-web", "url": "https://github.com/MicheleNuijten/statcheck-web", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "microsoft/markitdown", "url": "https://github.com/microsoft/markitdown", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "microsoft/playwright", "url": "https://github.com/microsoft/playwright", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false, "task": "Test a browser flow", "note": "Replay a checkout across Chromium, Firefox and WebKit with one test API. Install the matching browser binaries first.", "evidence": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671#readme", "checks": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671/.github/workflows", "license": "Apache-2.0", "release": "v1.66.1", "updated": "2026-12-19", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "milvus-io/milvus", "url": "https://github.com/milvus-io/milvus", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "mlflow/mlflow", "url": "https://github.com/mlflow/mlflow", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "modelcontextprotocol/servers", "url": "https://github.com/modelcontextprotocol/servers", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "momenbasel/PureMac", "url": "https://github.com/momenbasel/PureMac", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "mudler/LocalAI", "url": "https://github.com/mudler/LocalAI", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "netbirdio/netbird", "url": "https://github.com/netbirdio/netbird", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "nillebco/varda", "url": "https://github.com/nillebco/varda", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "nolabs-ai/nono", "url": "https://github.com/nolabs-ai/nono", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "ntsc-rs/ntsc-rs", "url": "https://github.com/ntsc-rs/ntsc-rs", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "omlahore/RemoveMacAI", "url": "https://github.com/omlahore/RemoveMacAI", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "open-webui/open-webui", "url": "https://github.com/open-webui/open-webui", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "openbroadcaster/observer", "url": "https://github.com/openbroadcaster/observer", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "opendatalab/MinerU", "url": "https://github.com/opendatalab/MinerU", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "OpenHands/OpenHands", "url": "https://github.com/OpenHands/OpenHands", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "openid/aauth", "url": "https://github.com/openid/aauth", "topics": ["AI Agent Protocols & Tooling"], "source": "Stars", "studio": false}, {"name": "ory/hydra", "url": "https://github.com/ory/hydra", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "OthmanAdi/commit-fm", "url": "https://github.com/OthmanAdi/commit-fm", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "paplessix/cadillac-radio", "url": "https://github.com/paplessix/cadillac-radio", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "pathwaycom/pathway", "url": "https://github.com/pathwaycom/pathway", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "Portkey-AI/gateway", "url": "https://github.com/Portkey-AI/gateway", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "PrefectHQ/fastmcp", "url": "https://github.com/PrefectHQ/fastmcp", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "promptfoo/promptfoo", "url": "https://github.com/promptfoo/promptfoo", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "pytorch/pytorch", "url": "https://github.com/pytorch/pytorch", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "ray-project/ray", "url": "https://github.com/ray-project/ray", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "run-llama/llama_index", "url": "https://github.com/run-llama/llama_index", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "Sagargupta16/awesome-mcp-servers", "url": "https://github.com/Sagargupta16/awesome-mcp-servers", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "savonet/liquidsoap", "url": "https://github.com/savonet/liquidsoap", "topics": ["Media"], "source": "Research", "studio": false, "task": "Run a radio station", "note": "Compose stream transformations in a script when a preset falls short. Choose a binary for your operating system and check the available operators.", "evidence": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1#readme", "checks": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1/.github/workflows", "license": "GPL-2.0", "release": "v2.4.7", "updated": "2026-12-17", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "ScopeBlind/agent-governance-testvectors", "url": "https://github.com/ScopeBlind/agent-governance-testvectors", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "sharkdp/fd", "url": "https://github.com/sharkdp/fd", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false, "task": "Prepare a search corpus", "note": "Collect files by extension before indexing. Hidden and ignored files are skipped by default.", "evidence": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811#readme", "checks": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811/.github/workflows", "license": "Apache-2.0", "release": "v10.5.2", "updated": "2026-12-13", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "SigNoz/signoz", "url": "https://github.com/SigNoz/signoz", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "sipyourdrink-ltd/andantino-community", "url": "https://github.com/sipyourdrink-ltd/andantino-community", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/bernstein", "url": "https://github.com/sipyourdrink-ltd/bernstein", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": true, "task": "Review an agent run", "note": "Verify a signed receipt after an agent run with the CLI demo. A valid receipt alone cannot establish that the answer was correct.", "evidence": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781#readme", "checks": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows", "license": "Apache-2.0", "release": "v4.1.1", "updated": "2026-12-19", "stage": "Guide", "evidenceLevel": "Documented", "story": "What survives when a workflow stops halfway?", "caseNote": "A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time.", "caseEvidence": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372", "caseLevel": "Lab", "review": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357"}, {"name": "sipyourdrink-ltd/bernstein-addons", "url": "https://github.com/sipyourdrink-ltd/bernstein-addons", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/bernstein-mcp", "url": "https://github.com/sipyourdrink-ltd/bernstein-mcp", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/ci", "url": "https://github.com/sipyourdrink-ltd/ci", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/hireex", "url": "https://github.com/sipyourdrink-ltd/hireex", "topics": ["Careers & Networking"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/patefona", "url": "https://github.com/sipyourdrink-ltd/patefona", "topics": ["Media"], "source": "Stars", "studio": true, "task": "Run a radio station", "note": "Generate a schedule from five fixture tracks using standard Python. This offline check exercises scheduling only.", "evidence": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c#readme", "checks": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c/.github/workflows", "license": "Apache-2.0", "release": "v1.1.0", "updated": "2026-12-19", "stage": "Guide", "evidenceLevel": "Documented"}, {"name": "sipyourdrink-ltd/regularcv", "url": "https://github.com/sipyourdrink-ltd/regularcv", "topics": ["Careers & Networking"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/roplu", "url": "https://github.com/sipyourdrink-ltd/roplu", "topics": ["Agent Governance & Security", "AI Agent Protocols & Tooling"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/segue", "url": "https://github.com/sipyourdrink-ltd/segue", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": true}, {"name": "sipyourdrink-ltd/yople", "url": "https://github.com/sipyourdrink-ltd/yople", "topics": ["AI Agent Protocols & Tooling"], "source": "Stars", "studio": true}, {"name": "smol-machines/smolvm", "url": "https://github.com/smol-machines/smolvm", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "SokratisVidros/pg-workflows", "url": "https://github.com/SokratisVidros/pg-workflows", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "standardagents/dmux", "url": "https://github.com/standardagents/dmux", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "strukto-ai/mirage", "url": "https://github.com/strukto-ai/mirage", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "supabase/supabase", "url": "https://github.com/supabase/supabase", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "superdurable/dex", "url": "https://github.com/superdurable/dex", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false, "status": "Source available \u00b7 reference only", "license": "Sustainable Use 1.0 (core)", "licenseUrl": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE", "evidence": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay", "evidenceLevel": "Documented", "story": "What survives when a workflow stops halfway?", "caseNote": "Dex stores each completed step\u2019s result so the workflow can pick up at the next step. The key question is when that result reaches storage."}, {"name": "SWE-agent/SWE-agent", "url": "https://github.com/SWE-agent/SWE-agent", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "tauri-apps/tauri", "url": "https://github.com/tauri-apps/tauri", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "TensorBlock/awesome-mcp-servers", "url": "https://github.com/TensorBlock/awesome-mcp-servers", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "tkem/mopidy-internetarchive", "url": "https://github.com/tkem/mopidy-internetarchive", "topics": ["Media"], "source": "Stars", "studio": false}, {"name": "tonsky/FiraCode", "url": "https://github.com/tonsky/FiraCode", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}, {"name": "trailofbits/algo", "url": "https://github.com/trailofbits/algo", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "trycua/cua", "url": "https://github.com/trycua/cua", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "umami-software/umami", "url": "https://github.com/umami-software/umami", "topics": ["Architecture & Developer Tools"], "source": "Stars", "studio": false}, {"name": "unclecode/crawl4ai", "url": "https://github.com/unclecode/crawl4ai", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "unslothai/unsloth", "url": "https://github.com/unslothai/unsloth", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "upstash/context7", "url": "https://github.com/upstash/context7", "topics": ["MCP, Grounded RAG & Data"], "source": "Stars", "studio": false}, {"name": "vaaraio/vaara", "url": "https://github.com/vaaraio/vaara", "topics": ["Agent Governance & Security"], "source": "Stars", "studio": false}, {"name": "vectordotdev/vector", "url": "https://github.com/vectordotdev/vector", "topics": ["Infra, Observability & Edge"], "source": "Stars", "studio": false}, {"name": "vercel-labs/agent-browser", "url": "https://github.com/vercel-labs/agent-browser", "topics": ["Coding Agents & Harnesses"], "source": "Stars", "studio": false}, {"name": "vllm-project/vllm", "url": "https://github.com/vllm-project/vllm", "topics": ["LLM Gateways & Inference"], "source": "Stars", "studio": false}, {"name": "warpdotdev/warp", "url": "https://github.com/warpdotdev/warp", "topics": ["OSINT, Recon & Dev Craft"], "source": "Stars", "studio": false}];
-const [task,topic,q,mode,count,results,more]=['task','topic','q','mode','count','results','more'].map(id=>document.getElementById(id));
-for(const [el,values] of [[task,rows.map(r=>r.task).filter(Boolean)],[topic,rows.flatMap(r=>r.topics)]])for(const v of [...new Set(values)].sort())el.add(new Option(v,v));
-let limit=5;
-function show(){
-const list=rows.filter(r=>(mode.selectedIndex===1||r.stage===['Guide','','Experimental'][mode.selectedIndex])&&(!task.value||task.value===r.task)&&(!topic.value||r.topics.includes(topic.value))&&[r.name,r.task,r.note,r.story,r.caseNote,...r.topics].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()));
-if(mode.selectedIndex===0){
- const seen=new Set(),first=[],rest=[];
- for(const r of list){(seen.has(r.task)?rest:first).push(r);seen.add(r.task)}
- list.splice(0,list.length,...first,...rest)
-}
-count.textContent=list.length?'Showing '+Math.min(limit,list.length)+' of '+list.length+' projects':'No matches. Clear search or change the filters.';
-results.replaceChildren();
-for(const r of list.slice(0,limit)){
-let a=document.createElement('article'); results.append(a);
-function line(tag,str){let e=document.createElement(tag);e.textContent=str;a.append(e);return e}
-function link(e,text,url){let b=document.createElement('a');b.href=url;b.textContent=text;e.append(b)}
-line('small',[r.task||r.topics.join(' / '),r.status,r.studio?'Studio':'',r.evidenceLevel].filter(Boolean).join(' · '));
-link(line('h2',''),r.name,r.url);
-if(r.licenseUrl)link(line("p",""),r.license,r.licenseUrl);
-if(r.note){line('p',r.note);let p=line('p','');link(p,'Guide',r.evidence);p.append(' · ');link(p,'Workflows',r.checks);p.append(' · '+r.license+(r.release?' · '+r.release:''))}
-}
-more.hidden=limit>=list.length;more.style.display=more.hidden?'none':'block'
-}
-document.querySelector('form').onsubmit=e=>e.preventDefault();
-for(let el of [q,task,topic,mode])el.oninput=()=>{limit=5;if(el===task){topic.value=q.value='';mode.selectedIndex=task.value?1:0}if(el===topic||el===q){mode.selectedIndex=1;task.value=''}show()};
-more.onclick=()=>{let old=limit;limit+=15;show();results.children[old]?.querySelector('a').focus()};show()
-</script></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Awesome Misfit Machines · Project directory</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #fff;
+      --surface: #f5f7f9;
+      --ink: #1f242b;
+      --muted: #5e646b;
+      --rule: #d5d8db;
+      --edge: #82878c;
+      --spine: #676d74;
+      --tone: #5a6067;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: Inter, system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #0d1117;
+        --surface: #151a20;
+        --ink: #e4e8ed;
+        --muted: #a5abb4;
+        --rule: #33383f;
+        --edge: #727980;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 var(--sans); }
+    main, header, footer { width: min(1180px, 90%); margin-inline: auto; }
+    h1, h2, h3, p { margin: 0; }
+    a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+    .skip { position: absolute; top: -6rem; padding: .6rem 1rem; background: var(--page); }
+    .skip:focus { top: .5rem; }
+    .masthead, nav, .section-heading, .bottom { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+    .masthead { justify-content: space-between; padding: 1rem 0; border-bottom: 1px solid var(--edge); }
+    .studio-name { font: 600 20px var(--serif); }
+    nav, footer, summary, .caption, .meta, .count, .owner, th { font-size: 14px; }
+    .cover { display: grid; grid-template-columns: minmax(80px, 17%) 1fr; margin: 1.5rem 0 2rem; }
+    .spine { display: grid; place-items: center; background: var(--spine); overflow: hidden; }
+    .spine svg { width: 100%; height: auto; }
+    .cover-copy { padding: .25rem 0 .25rem clamp(1rem, 3vw, 2.75rem); }
+    h1 { font: 400 clamp(2.5rem, 5.3vw, 4.5rem)/1.04 var(--serif); letter-spacing: -.045em; text-wrap: balance; }
+    .cover p { max-width: 58ch; margin: .8rem 0 1rem; text-wrap: pretty; }
+    .rule { height: 6px; border-top: 2px solid var(--spine); border-right: 2px solid var(--spine); }
+    h2 { font: 600 30px/1.2 var(--serif); letter-spacing: -.025em; }
+    h3 { font: 600 20px/1.25 var(--serif); }
+    .section-heading { justify-content: space-between; }
+    .count, .meta, .owner, .caption { color: var(--muted); }
+    .count, table { font-variant-numeric: tabular-nums; }
+    form { margin: 1rem 0; }
+    fieldset { border: 0; display: grid; min-width: 0; margin: 0; padding: 0; gap: .75rem; grid-template-columns: 2fr 1.5fr 1.4fr 1fr auto; align-items: end; }
+    .field { min-width: 0; }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: .25rem; }
+    input, select, button { font: inherit; font-size: 16px; color: var(--ink); background: var(--page); border: 1px solid var(--edge); border-radius: 3px; padding: .45rem .65rem; min-height: 44px; }
+    input, select { width: 100%; }
+    input::placeholder { color: var(--muted); opacity: 1; }
+    button, summary { cursor: pointer; }
+    button:hover, button:focus-visible, select:hover, input:hover { border-color: var(--ink); }
+    button:hover, button:active { background: var(--surface); }
+    button:disabled { color: var(--muted); cursor: default; }
+    .directory-group { margin-top: 1.75rem; }
+    .directory-group h3 { padding-bottom: .5rem; border-bottom: 2px solid var(--ink); scroll-margin-block-start: .5rem; }
+    table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+    th, td { text-align: left; vertical-align: top; }
+    th { font-weight: 600; color: var(--muted); background: var(--surface); padding: .45rem .75rem; }
+    th:first-child { width: 32%; }
+    td { padding: .6rem .75rem; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+    td:first-child a { font-weight: 600; }
+    .owner { display: block; }
+    details { margin-top: .45rem; }
+    summary { width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
+    summary:hover { text-decoration-thickness: 2px; }
+    details p { margin: .45rem 0; max-width: 72ch; }
+    .empty { padding: 1.25rem; background: var(--surface); border-left: 3px solid var(--edge); }
+    aside { border-top: 2px solid var(--ink); margin-top: 3rem; padding: 1.2rem 0; }
+    aside > p, aside article { max-width: 72ch; margin-top: .75rem; }
+    aside article p { margin-top: .25rem; }
+    .bottom { justify-content: space-between; border-top: 1px solid var(--edge); margin: 1rem 0; padding: 1rem 0; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    @media (max-width: 900px) {
+      fieldset { grid-template-columns: 1fr 1fr auto; }
+      .search { grid-column: span 2; }
+      .task { grid-column: 1 / 2; grid-row: 2; }
+      .topic { grid-column: 2 / 3; grid-row: 2; }
+      .scope { grid-column: 3 / 4; grid-row: 1; }
+    }
+    @media (max-width: 600px) {
+      main, header, footer { width: calc(100% - 2rem); }
+      .masthead { gap: .5rem; }
+      nav { gap: .8rem; }
+      .cover { grid-template-columns: 32px 1fr; margin: 1rem 0 1.5rem; }
+      .spine svg { width: 100%; }
+      h1 { font-size: 2.5rem; }
+      .cover-copy { padding-left: .8rem; }
+      .section-heading { gap: .35rem; }
+      fieldset { grid-template-columns: 1fr 1fr; }
+      .search, .scope, .task, .topic { grid-column: auto; grid-row: auto; }
+      .search { grid-column: 1 / -1; }
+      th:first-child { width: 39%; }
+      td, th { padding-inline: .35rem; }
+      td { font-size: 14px; }
+      .owner { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header>
+    <div class="masthead">
+      <a class="studio-name" href="https://github.com/sipyourdrink-ltd">Sip Your Drink</a>
+      <nav aria-label="Catalog"><a href="#directory">Directory</a><a href="#field-note">Field note</a></nav>
+    </div>
+    <div class="cover">
+      <div class="spine" aria-hidden="true">
+        <svg viewBox="0 0 320 320" focusable="false" aria-hidden="true"><clipPath id="shelf"><rect x="0" y="0" width="320" height="320"/></clipPath><rect x="0" y="0" width="320" height="320" fill="#676D74"/><g clip-path="url(#shelf)"><g transform="translate(0 0)"><path d="M0 200 H320 M0 224 H320 M0 248 H320 M0 272 H320 M0 296 H320 " stroke="#5A6067" stroke-width="2" fill="none"/></g></g><clipPath id="shelfy"><rect x="-10" y="10" width="60" height="60"/></clipPath><g transform="translate(85.683 49.587) scale(4.247)" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"><g clip-path="url(#shelfy)"><path d="M1.67 6 L17.5 28 L33.33 6"/></g><path d="M17.5 28 V46"/><path d="M9.585 17 H25.415 L17.5 28 Z" fill="#FFFFFF" stroke="none"/></g></svg>
+      </div>
+      <div class="cover-copy">
+        <h1>Awesome Misfit Machines</h1>
+        <p>A directory of tools for building software, checking AI systems and running internet radio. Choose a task to find a project you can use.</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="directory">
+      <div class="section-heading">
+        <h2 id="directory" tabindex="-1">Project directory</h2>
+        <p class="count" id="count" role="status">145 projects</p>
+      </div>
+      <form id="filters" hidden role="search" aria-label="Filter projects">
+        <fieldset>
+          <legend class="sr-only">Filter projects</legend>
+          <div class="field search"><label for="query">Search projects</label><input id="query" type="search" aria-label="Search projects" placeholder="Name, use or topic"></div>
+          <div class="field task"><label for="task">Task</label><select id="task"><option value="">All tasks</option><option>Build and test software</option><option>Connect tools to agents</option><option>Find and check data</option><option>Make radio and explore recordings</option><option>Monitor a service</option><option>Operate services</option><option>Organize work and find people</option><option>Prepare a search corpus</option><option>Record a terminal demo</option><option>Review agent actions</option><option>Review an agent run</option><option>Run a radio station</option><option>Run and compare models</option><option>Test a browser flow</option></select></div>
+          <div class="field topic"><label for="topic">Topic</label><select id="topic"><option value="">All topics</option><option>AI Agent Protocols &amp; Tooling</option><option>Agent Governance &amp; Security</option><option>Architecture &amp; Developer Tools</option><option>Careers &amp; Networking</option><option>Coding Agents &amp; Harnesses</option><option>Infra, Observability &amp; Edge</option><option>LLM Gateways &amp; Inference</option><option>MCP, Grounded RAG &amp; Data</option><option>Media</option><option>OSINT, Recon &amp; Dev Craft</option></select></div>
+          <div class="field scope"><label for="collection">Collection</label><select id="collection"><option value="">All projects</option><option value="frontPage">Front page</option><option value="evidence">Evidence notes</option><option value="lab">Lab notes</option><option value="studio">Studio</option></select></div>
+          <button type="reset" id="reset">Clear filters</button>
+        </fieldset>
+      </form>
+      <noscript><p>Use your browser’s Find command to search the directory.</p></noscript>
+      <div id="empty" class="empty" hidden><strong>No matching projects.</strong> Clear a filter or try a broader search.</div>
+      <div id="groups"><section class="directory-group" aria-labelledby="group-1"><h3 id="group-1">Build and test software</h3><table><caption class="sr-only">Build and test software projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="anthropics/claude-code"><td><a href="https://github.com/anthropics/claude-code">claude-code</a><span class="owner">anthropics</span></td><td>Ask a terminal agent to explain or edit files in the current repository.</td></tr>
+<tr data-project="charmbracelet/vhs"><td><a href="https://github.com/charmbracelet/vhs">vhs</a><span class="owner">charmbracelet</span></td><td>Turn a scripted terminal session into a replayable visual walkthrough.<details><summary>Documented · evidence</summary><p>Render a repeatable CLI walkthrough from a tape file. The renderer needs FFmpeg on the executable path.</p><p class="meta"><a href="https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a#readme">Source</a> · <a href="https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a/.github/workflows">Workflows</a> · MIT · v2.0.1</p></details></td></tr>
+<tr data-project="earendil-works/pi"><td><a href="https://github.com/earendil-works/pi">pi</a><span class="owner">earendil-works</span></td><td>Adapt a coding agent with custom extensions, prompts and tools.</td></tr>
+<tr data-project="github/spec-kit"><td><a href="https://github.com/github/spec-kit">spec-kit</a><span class="owner">github</span></td><td>Write a specification to guide and review a software implementation.</td></tr>
+<tr data-project="MengTo/threeui"><td><a href="https://github.com/MengTo/threeui">threeui</a><span class="owner">MengTo</span></td><td>Inspect interactive UI components and their community source code.</td></tr>
+<tr data-project="microsoft/playwright"><td><a href="https://github.com/microsoft/playwright">playwright</a><span class="owner">microsoft</span></td><td>Run the same browser test against Chromium, Firefox and WebKit.<details><summary>Documented · evidence</summary><p>Replay a checkout across Chromium, Firefox and WebKit with one test API. Install the matching browser binaries first.</p><p class="meta"><a href="https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671#readme">Source</a> · <a href="https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671/.github/workflows">Workflows</a> · Apache-2.0 · v1.66.1</p></details></td></tr>
+<tr data-project="standardagents/dmux"><td><a href="https://github.com/standardagents/dmux">dmux</a><span class="owner">standardagents</span></td><td>Organize coding agent sessions around separate Git worktrees.</td></tr>
+<tr data-project="tauri-apps/tauri"><td><a href="https://github.com/tauri-apps/tauri">tauri</a><span class="owner">tauri-apps</span></td><td>Package a web frontend as a desktop or mobile application.</td></tr>
+<tr data-project="137137137/OpenDisk"><td><a href="https://github.com/137137137/OpenDisk">OpenDisk</a><span class="owner">137137137</span></td><td>Find which directories occupy space on a Mac before choosing what to move.</td></tr>
+<tr data-project="aaif-goose/goose"><td><a href="https://github.com/aaif-goose/goose">goose</a><span class="owner">aaif-goose</span></td><td>Give a coding agent a repository task that includes editing files and running tests.</td></tr>
+<tr data-project="AgentWorkforce/relay"><td><a href="https://github.com/AgentWorkforce/relay">relay</a><span class="owner">AgentWorkforce</span></td><td>Coordinate coding agents that need to exchange messages during a task.</td></tr>
+<tr data-project="ajayvnkt/agent-vcr"><td><a href="https://github.com/ajayvnkt/agent-vcr">agent-vcr</a><span class="owner">ajayvnkt</span></td><td>Record an LLM tool call as a fixture and compare later runs against it.</td></tr>
+<tr data-project="alibaba/open-code-review"><td><a href="https://github.com/alibaba/open-code-review">open-code-review</a><span class="owner">alibaba</span></td><td>Combine deterministic checks and model-assisted code review in one pipeline.</td></tr>
+<tr data-project="andyrewlee/awesome-agent-orchestrators"><td><a href="https://github.com/andyrewlee/awesome-agent-orchestrators">awesome-agent-orchestrators</a><span class="owner">andyrewlee</span></td><td>Compare orchestration tools before choosing how to coordinate multiple coding agents.</td></tr>
+<tr data-project="anomalyco/opencode"><td><a href="https://github.com/anomalyco/opencode">opencode</a><span class="owner">anomalyco</span></td><td>Work through a repository change with an interactive coding agent.</td></tr>
+<tr data-project="anthropics/claude-code-playground"><td><a href="https://github.com/anthropics/claude-code-playground">claude-code-playground</a><span class="owner">anthropics</span></td><td>Compare real Claude Code setups and hooks shared by Anthropic&#x27;s developer relations team.</td></tr>
+<tr data-project="anthropics/rattle"><td><a href="https://github.com/anthropics/rattle">rattle</a><span class="owner">anthropics</span></td><td>Study how a research language couples low-level programs with correctness proofs.<p class="caption">Unmaintained research preview</p></td></tr>
+<tr data-project="browser-use/browser-use"><td><a href="https://github.com/browser-use/browser-use">browser-use</a><span class="owner">browser-use</span></td><td>Automate a browser task that requires interacting with the page.</td></tr>
+<tr data-project="bytedance/deer-flow"><td><a href="https://github.com/bytedance/deer-flow">deer-flow</a><span class="owner">bytedance</span></td><td>Split a long research task across agent tools and sandboxed execution.</td></tr>
+<tr data-project="cft0808/edict"><td><a href="https://github.com/cft0808/edict">edict</a><span class="owner">cft0808</span></td><td>Follow work handed between agents with different responsibilities in OpenClaw.</td></tr>
+<tr data-project="cline/cline"><td><a href="https://github.com/cline/cline">cline</a><span class="owner">cline</span></td><td>Work on a code change using an assistant in your editor or terminal.</td></tr>
+<tr data-project="copperheadhq/copperhead"><td><a href="https://github.com/copperheadhq/copperhead">copperhead</a><span class="owner">copperheadhq</span></td><td>Explore an early coding assistant that works on KiCad circuit-board projects.</td></tr>
+<tr data-project="Eugeny/tabby"><td><a href="https://github.com/Eugeny/tabby">tabby</a><span class="owner">Eugeny</span></td><td>Manage terminal sessions across local shells and remote machines.</td></tr>
+<tr data-project="google-gemini/gemini-cli"><td><a href="https://github.com/google-gemini/gemini-cli">gemini-cli</a><span class="owner">google-gemini</span></td><td>Work on a repository with Gemini in a terminal session.</td></tr>
+<tr data-project="imran-siddique/Architecting-at-Scale"><td><a href="https://github.com/imran-siddique/Architecting-at-Scale">Architecting-at-Scale</a><span class="owner">imran-siddique</span></td><td>Find the code and design notes for a chapter of Architecting at Scale.</td></tr>
+<tr data-project="Itshardtofindagoodname/Tornedo"><td><a href="https://github.com/Itshardtofindagoodname/Tornedo">Tornedo</a><span class="owner">Itshardtofindagoodname</span></td><td>Find and download a publicly distributed torrent from a terminal.</td></tr>
+<tr data-project="momenbasel/PureMac"><td><a href="https://github.com/momenbasel/PureMac">PureMac</a><span class="owner">momenbasel</span></td><td>Review and clean up unwanted files on a Mac.</td></tr>
+<tr data-project="nillebco/varda"><td><a href="https://github.com/nillebco/varda">varda</a><span class="owner">nillebco</span></td><td>Track Markdown tasks across repositories and run them with a configured agent.</td></tr>
+<tr data-project="omlahore/RemoveMacAI"><td><a href="https://github.com/omlahore/RemoveMacAI">RemoveMacAI</a><span class="owner">omlahore</span></td><td>Manage Apple Intelligence settings and locally installed model files on a Mac.</td></tr>
+<tr data-project="OpenHands/OpenHands"><td><a href="https://github.com/OpenHands/OpenHands">OpenHands</a><span class="owner">OpenHands</span></td><td>Delegate a software task to an agent that works in a development environment.</td></tr>
+<tr data-project="sipyourdrink-ltd/segue"><td><a href="https://github.com/sipyourdrink-ltd/segue">segue</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Carry a handoff summary into the next Claude Code context after compaction.</td></tr>
+<tr data-project="SWE-agent/SWE-agent"><td><a href="https://github.com/SWE-agent/SWE-agent">SWE-agent</a><span class="owner">SWE-agent</span></td><td>Give a coding agent a GitHub issue to investigate and propose a fix.</td></tr>
+<tr data-project="tonsky/FiraCode"><td><a href="https://github.com/tonsky/FiraCode">FiraCode</a><span class="owner">tonsky</span></td><td>Set programming ligatures in a monospaced editor font.</td></tr>
+<tr data-project="vercel-labs/agent-browser"><td><a href="https://github.com/vercel-labs/agent-browser">agent-browser</a><span class="owner">vercel-labs</span></td><td>Control browser interactions from an agent-facing command line.</td></tr>
+<tr data-project="warpdotdev/warp"><td><a href="https://github.com/warpdotdev/warp">warp</a><span class="owner">warpdotdev</span></td><td>Work with a coding assistant inside a terminal-based development environment.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-2"><h3 id="group-2">Connect tools to agents</h3><table><caption class="sr-only">Connect tools to agents projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="kobomarun/flowlite-mcp-bridge"><td><a href="https://github.com/kobomarun/flowlite-mcp-bridge">flowlite-mcp-bridge</a><span class="owner">kobomarun</span></td><td>Expose an existing FlowLite workflow as an MCP tool.</td></tr>
+<tr data-project="modelcontextprotocol/servers"><td><a href="https://github.com/modelcontextprotocol/servers">servers</a><span class="owner">modelcontextprotocol</span></td><td>Study the reference servers when connecting a new tool through MCP.</td></tr>
+<tr data-project="PrefectHQ/fastmcp"><td><a href="https://github.com/PrefectHQ/fastmcp">fastmcp</a><span class="owner">PrefectHQ</span></td><td>Build an MCP server or client in Python.</td></tr>
+<tr data-project="sipyourdrink-ltd/yople"><td><a href="https://github.com/sipyourdrink-ltd/yople">yople</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Assign responsibilities and review work shared by people and agents.</td></tr>
+<tr data-project="TensorBlock/awesome-mcp-servers"><td><a href="https://github.com/TensorBlock/awesome-mcp-servers">awesome-mcp-servers</a><span class="owner">TensorBlock</span></td><td>Inspect server profiles and configuration previews before connecting an MCP tool.</td></tr>
+<tr data-project="upstash/context7"><td><a href="https://github.com/upstash/context7">context7</a><span class="owner">upstash</span></td><td>Look up current library documentation while working with a coding agent.</td></tr>
+<tr data-project="AIAnytime/Awesome-MCP-Servers"><td><a href="https://github.com/AIAnytime/Awesome-MCP-Servers">Awesome-MCP-Servers</a><span class="owner">AIAnytime</span></td><td>Find a Python reference implementation while evaluating MCP servers.</td></tr>
+<tr data-project="BeehiveInnovations/pal-mcp-server"><td><a href="https://github.com/BeehiveInnovations/pal-mcp-server">pal-mcp-server</a><span class="owner">BeehiveInnovations</span></td><td>Connect a coding assistant to additional model providers through MCP.</td></tr>
+<tr data-project="ComposioHQ/composio"><td><a href="https://github.com/ComposioHQ/composio">composio</a><span class="owner">ComposioHQ</span></td><td>Connect an agent to application tools and manage their authentication.</td></tr>
+<tr data-project="langchain-ai/langgraph"><td><a href="https://github.com/langchain-ai/langgraph">langgraph</a><span class="owner">langchain-ai</span></td><td>Represent an agent workflow as a graph of steps and transitions.</td></tr>
+<tr data-project="mem0ai/mem0"><td><a href="https://github.com/mem0ai/mem0">mem0</a><span class="owner">mem0ai</span></td><td>Keep selected context available to an agent across conversations.</td></tr>
+<tr data-project="Sagargupta16/awesome-mcp-servers"><td><a href="https://github.com/Sagargupta16/awesome-mcp-servers">awesome-mcp-servers</a><span class="owner">Sagargupta16</span></td><td>Browse MCP servers by the tools and resources they expose.</td></tr>
+<tr data-project="strukto-ai/mirage"><td><a href="https://github.com/strukto-ai/mirage">mirage</a><span class="owner">strukto-ai</span></td><td>Present connected storage to an agent through a virtual filesystem and terminal.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-3"><h3 id="group-3">Find and check data</h3><table><caption class="sr-only">Find and check data projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="chernistry/coactivity"><td><a href="https://github.com/chernistry/coactivity">coactivity</a><span class="owner">chernistry · Studio</span></td><td>Measure how closely two activity time series move together.</td></tr>
+<tr data-project="chernistry/trilingual-retrieval-bench"><td><a href="https://github.com/chernistry/trilingual-retrieval-bench">trilingual-retrieval-bench</a><span class="owner">chernistry · Studio</span></td><td>Check retrieval results against known answers in Hebrew, Russian and English.<details><summary>Documented · evidence</summary><p>Check Russian, Hebrew and English queries against known answers. Python 3 validates the fixtures, but scoring requires a separate retrieval engine.</p><p class="meta"><a href="https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1#readme">Source</a> · <a href="https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1/.github/workflows">Workflows</a> · Apache-2.0</p></details></td></tr>
+<tr data-project="docling-project/docling"><td><a href="https://github.com/docling-project/docling">docling</a><span class="owner">docling-project</span></td><td>Convert a PDF to Markdown and inspect the reading order before indexing.<details><summary>Documented · evidence</summary><p>Convert a PDF to Markdown from the CLI to inspect reading order before indexing. Use Python 3.10 or newer.</p><p class="meta"><a href="https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7#readme">Source</a> · <a href="https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7/.github/workflows">Workflows</a> · MIT · v2.159.1</p></details></td></tr>
+<tr data-project="Max070/cellgraph"><td><a href="https://github.com/Max070/cellgraph">cellgraph</a><span class="owner">Max070</span></td><td>Trace spreadsheet formula dependencies before changing an input cell.</td></tr>
+<tr data-project="MicheleNuijten/statcheck-web"><td><a href="https://github.com/MicheleNuijten/statcheck-web">statcheck-web</a><span class="owner">MicheleNuijten</span></td><td>Check whether the p-values in a paper agree with its reported test statistics.</td></tr>
+<tr data-project="microsoft/markitdown"><td><a href="https://github.com/microsoft/markitdown">markitdown</a><span class="owner">microsoft</span></td><td>Convert office files and other documents into Markdown for inspection.</td></tr>
+<tr data-project="milvus-io/milvus"><td><a href="https://github.com/milvus-io/milvus">milvus</a><span class="owner">milvus-io</span></td><td>Index vectors and retrieve nearest neighbors for a search application.</td></tr>
+<tr data-project="sharkdp/fd"><td><a href="https://github.com/sharkdp/fd">fd</a><span class="owner">sharkdp</span></td><td>Find files by extension or path before assembling a corpus.<details><summary>Documented · evidence</summary><p>Collect files by extension before indexing. Hidden and ignored files are skipped by default.</p><p class="meta"><a href="https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811#readme">Source</a> · <a href="https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811/.github/workflows">Workflows</a> · Apache-2.0 · v10.5.2</p></details></td></tr>
+<tr data-project="sipyourdrink-ltd/andantino-community"><td><a href="https://github.com/sipyourdrink-ltd/andantino-community">andantino-community</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Find an exact quote offline in local PDFs and open the source on an Apple Silicon Mac.</td></tr>
+<tr data-project="CarnegieHall/linked-data"><td><a href="https://github.com/CarnegieHall/linked-data">linked-data</a><span class="owner">CarnegieHall</span></td><td>Explore the linked data behind Carnegie Hall&#x27;s performance history.</td></tr>
+<tr data-project="D4Vinci/Scrapling"><td><a href="https://github.com/D4Vinci/Scrapling">Scrapling</a><span class="owner">D4Vinci</span></td><td>Extract structured records from web pages you are authorized to collect.</td></tr>
+<tr data-project="dpaleka/consistency-forecasting"><td><a href="https://github.com/dpaleka/consistency-forecasting">consistency-forecasting</a><span class="owner">dpaleka</span></td><td>Check whether a forecasting model gives consistent answers to related questions.</td></tr>
+<tr data-project="firecrawl/firecrawl"><td><a href="https://github.com/firecrawl/firecrawl">firecrawl</a><span class="owner">firecrawl</span></td><td>Convert content from an authorized website into a form suitable for indexing.</td></tr>
+<tr data-project="helrond/staticAid"><td><a href="https://github.com/helrond/staticAid">staticAid</a><span class="owner">helrond</span></td><td>Publish archival descriptions from JSON as a static Jekyll site.</td></tr>
+<tr data-project="infiniflow/ragflow"><td><a href="https://github.com/infiniflow/ragflow">ragflow</a><span class="owner">infiniflow</span></td><td>Build a retrieval workflow that grounds answers in a document collection.</td></tr>
+<tr data-project="opendatalab/MinerU"><td><a href="https://github.com/opendatalab/MinerU">MinerU</a><span class="owner">opendatalab</span></td><td>Convert complex PDFs and office files into Markdown or JSON for downstream processing.</td></tr>
+<tr data-project="pathwaycom/pathway"><td><a href="https://github.com/pathwaycom/pathway">pathway</a><span class="owner">pathwaycom</span></td><td>Build a Python data pipeline that updates as new events arrive.</td></tr>
+<tr data-project="run-llama/llama_index"><td><a href="https://github.com/run-llama/llama_index">llama_index</a><span class="owner">run-llama</span></td><td>Prepare documents for a retrieval-based application.</td></tr>
+<tr data-project="unclecode/crawl4ai"><td><a href="https://github.com/unclecode/crawl4ai">crawl4ai</a><span class="owner">unclecode</span></td><td>Extract content from permitted pages for a search or document pipeline.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-4"><h3 id="group-4">Make radio and explore recordings</h3><table><caption class="sr-only">Make radio and explore recordings projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="AzuraCast/AzuraCast"><td><a href="https://github.com/AzuraCast/AzuraCast">AzuraCast</a><span class="owner">AzuraCast</span></td><td>Explore a station&#x27;s scheduling and management interface in a web demo.<details><summary>Documented · evidence</summary><p>Try station management in a live web demo before budgeting for a self-hosted installation. The demo cannot measure your server capacity.</p><p class="meta"><a href="https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f#readme">Source</a> · <a href="https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f/.github/workflows">Workflows</a> · AGPL-3.0</p></details></td></tr>
+<tr data-project="dehy/heron-broadcaster"><td><a href="https://github.com/dehy/heron-broadcaster">heron-broadcaster</a><span class="owner">dehy</span></td><td>Try clock-based music rotations and crossfades on a Linux broadcast host.<details><summary>Lab · evidence</summary><p>Experiment with weekly music rotations and crossfades on Linux using Docker Compose. The maintainers describe it as early development.</p><p class="meta"><a href="https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7#readme">Source</a> · <a href="https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7/.github/workflows">Workflows</a> · AGPL-3.0 · v0.4.0</p></details></td></tr>
+<tr data-project="dtcooper/tomato"><td><a href="https://github.com/dtcooper/tomato">tomato</a><span class="owner">dtcooper</span></td><td>Play scheduled spots at an event where the desktop client may lose connectivity.<details><summary>Documented · evidence</summary><p>Test playout at an event with intermittent connectivity. The desktop client supports interruptions and still needs a Django server for setup.</p><p class="meta"><a href="https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d#readme">Source</a> · <a href="https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d/.github/workflows">Workflows</a> · MIT · v0.14.4</p></details></td></tr>
+<tr data-project="dzoey/RecordCheck78"><td><a href="https://github.com/dzoey/RecordCheck78">RecordCheck78</a><span class="owner">dzoey</span></td><td>Check whether a 78 rpm record is already represented in the Internet Archive.</td></tr>
+<tr data-project="juantoledo/shortwave-atlas"><td><a href="https://github.com/juantoledo/shortwave-atlas">shortwave-atlas</a><span class="owner">juantoledo</span></td><td>Tune a supported shortwave radio and locate the transmitter on a map.</td></tr>
+<tr data-project="ntsc-rs/ntsc-rs"><td><a href="https://github.com/ntsc-rs/ntsc-rs">ntsc-rs</a><span class="owner">ntsc-rs</span></td><td>Apply analog tape artifacts to digital footage in a video editor.</td></tr>
+<tr data-project="savonet/liquidsoap"><td><a href="https://github.com/savonet/liquidsoap">liquidsoap</a><span class="owner">savonet</span></td><td>Script how audio sources are selected and transformed into a broadcast stream.<details><summary>Documented · evidence</summary><p>Compose stream transformations in a script when a preset falls short. Choose a binary for your operating system and check the available operators.</p><p class="meta"><a href="https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1#readme">Source</a> · <a href="https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1/.github/workflows">Workflows</a> · GPL-2.0 · v2.4.7</p></details></td></tr>
+<tr data-project="sipyourdrink-ltd/patefona"><td><a href="https://github.com/sipyourdrink-ltd/patefona">patefona</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Generate a broadcast schedule from five sample tracks before setting up a stream.<details><summary>Documented · evidence</summary><p>Generate a schedule from five fixture tracks using standard Python. This offline check exercises scheduling only.</p><p class="meta"><a href="https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c#readme">Source</a> · <a href="https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c/.github/workflows">Workflows</a> · Apache-2.0 · v1.1.0</p></details></td></tr>
+<tr data-project="tkem/mopidy-internetarchive"><td><a href="https://github.com/tkem/mopidy-internetarchive">mopidy-internetarchive</a><span class="owner">tkem</span></td><td>Play recordings from the Internet Archive in Mopidy.</td></tr>
+<tr data-project="codebox/old-time-radio"><td><a href="https://github.com/codebox/old-time-radio">old-time-radio</a><span class="owner">codebox</span></td><td>See how classic radio programs can be assembled into an internet station.</td></tr>
+<tr data-project="dtcooper/crazyarms"><td><a href="https://github.com/dtcooper/crazyarms">crazyarms</a><span class="owner">dtcooper</span></td><td>Organize playout and scheduling for an internet radio station.</td></tr>
+<tr data-project="ggerganov/ggwave"><td><a href="https://github.com/ggerganov/ggwave">ggwave</a><span class="owner">ggerganov</span></td><td>Transmit small messages between devices using sound.</td></tr>
+<tr data-project="Jtekkk/spun-on-wax"><td><a href="https://github.com/Jtekkk/spun-on-wax">spun-on-wax</a><span class="owner">Jtekkk</span></td><td>Recreate the sound of wax cylinder recordings with an audio plugin.</td></tr>
+<tr data-project="openbroadcaster/observer"><td><a href="https://github.com/openbroadcaster/observer">observer</a><span class="owner">openbroadcaster</span></td><td>Schedule programs and manage a station&#x27;s media library and playout.</td></tr>
+<tr data-project="OthmanAdi/commit-fm"><td><a href="https://github.com/OthmanAdi/commit-fm">commit-fm</a><span class="owner">OthmanAdi</span></td><td>Display GitHub activity as a radio-style now-playing banner in a profile README.</td></tr>
+<tr data-project="paplessix/cadillac-radio"><td><a href="https://github.com/paplessix/cadillac-radio">cadillac-radio</a><span class="owner">paplessix</span></td><td>Explore AM demodulation by adjusting an interactive radio circuit.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-5"><h3 id="group-5">Operate services</h3><table><caption class="sr-only">Operate services projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="caddyserver/caddy"><td><a href="https://github.com/caddyserver/caddy">caddy</a><span class="owner">caddyserver</span></td><td>Serve a website over HTTPS with automatic certificate management.</td></tr>
+<tr data-project="hashicorp/terraform"><td><a href="https://github.com/hashicorp/terraform">terraform</a><span class="owner">hashicorp</span></td><td>Describe infrastructure changes in configuration and inspect the plan before applying it.</td></tr>
+<tr data-project="Infisical/infisical"><td><a href="https://github.com/Infisical/infisical">infisical</a><span class="owner">Infisical</span></td><td>Manage application credentials and certificates across environments.</td></tr>
+<tr data-project="louislam/uptime-kuma"><td><a href="https://github.com/louislam/uptime-kuma">uptime-kuma</a><span class="owner">louislam</span></td><td>Monitor an HTTP endpoint and choose where to send downtime notifications.<details><summary>Documented · evidence</summary><p>Set an HTTP monitor with a notification channel using Docker Compose. A successful response alone cannot verify a checkout.</p><p class="meta"><a href="https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3#readme">Source</a> · <a href="https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3/.github/workflows">Workflows</a> · MIT · 2.5.13</p></details></td></tr>
+<tr data-project="SigNoz/signoz"><td><a href="https://github.com/SigNoz/signoz">signoz</a><span class="owner">SigNoz</span></td><td>Correlate application traces, metrics and logs collected through OpenTelemetry.</td></tr>
+<tr data-project="SokratisVidros/pg-workflows"><td><a href="https://github.com/SokratisVidros/pg-workflows">pg-workflows</a><span class="owner">SokratisVidros</span></td><td>Save TypeScript workflow steps in Postgres so a retry skips completed work.</td></tr>
+<tr data-project="superdurable/dex"><td><a href="https://github.com/superdurable/dex">dex</a><span class="owner">superdurable</span></td><td>Study how a workflow resumes after a completed step has been recorded.<p class="caption">Source available · reference only</p><details><summary>Documented · evidence</summary><p>Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage.</p><p class="meta"><a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay">Source</a> · <a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE">Sustainable Use 1.0 (core)</a></p></details></td></tr>
+<tr data-project="vectordotdev/vector"><td><a href="https://github.com/vectordotdev/vector">vector</a><span class="owner">vectordotdev</span></td><td>Collect, transform and route logs and other observability events.</td></tr>
+<tr data-project="airbnb/skipper"><td><a href="https://github.com/airbnb/skipper">skipper</a><span class="owner">airbnb</span></td><td>Give a JVM application a workflow that can resume after an interruption.</td></tr>
+<tr data-project="apple/container"><td><a href="https://github.com/apple/container">container</a><span class="owner">apple</span></td><td>Run Linux containers in lightweight virtual machines on a Mac.</td></tr>
+<tr data-project="fractaledmind/acidic_job"><td><a href="https://github.com/fractaledmind/acidic_job">acidic_job</a><span class="owner">fractaledmind</span></td><td>Add durable, multi-step work to a Ruby application that uses Active Job.</td></tr>
+<tr data-project="gravitl/netmaker"><td><a href="https://github.com/gravitl/netmaker">netmaker</a><span class="owner">gravitl</span></td><td>Build an overlay network that connects machines using WireGuard.</td></tr>
+<tr data-project="GyulyVGC/sniffnet"><td><a href="https://github.com/GyulyVGC/sniffnet">sniffnet</a><span class="owner">GyulyVGC</span></td><td>Watch which applications and hosts are generating network traffic.</td></tr>
+<tr data-project="kubeshark/kubeshark"><td><a href="https://github.com/kubeshark/kubeshark">kubeshark</a><span class="owner">kubeshark</span></td><td>Inspect network traffic in the context of your own Kubernetes workloads.</td></tr>
+<tr data-project="netbirdio/netbird"><td><a href="https://github.com/netbirdio/netbird">netbird</a><span class="owner">netbirdio</span></td><td>Connect team devices through a private network with identity-based access.</td></tr>
+<tr data-project="sipyourdrink-ltd/ci"><td><a href="https://github.com/sipyourdrink-ltd/ci">ci</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Reuse the studio&#x27;s GitHub Actions workflows across repositories.</td></tr>
+<tr data-project="supabase/supabase"><td><a href="https://github.com/supabase/supabase">supabase</a><span class="owner">supabase</span></td><td>Build an application around a managed Postgres database and associated services.</td></tr>
+<tr data-project="trailofbits/algo"><td><a href="https://github.com/trailofbits/algo">algo</a><span class="owner">trailofbits</span></td><td>Set up a personal VPN on a cloud machine.</td></tr>
+<tr data-project="umami-software/umami"><td><a href="https://github.com/umami-software/umami">umami</a><span class="owner">umami-software</span></td><td>Measure visits and conversions for a website you operate.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-6"><h3 id="group-6">Organize work and find people</h3><table><caption class="sr-only">Organize work and find people projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="chernistry/tigra"><td><a href="https://github.com/chernistry/tigra">tigra</a><span class="owner">chernistry · Studio</span></td><td>Explore your own LinkedIn connections as a local interactive map.</td></tr>
+<tr data-project="lirantal/awesome-opensource-israel"><td><a href="https://github.com/lirantal/awesome-opensource-israel">awesome-opensource-israel</a><span class="owner">lirantal</span></td><td>Discover open-source software and contributors in the Israeli developer community.</td></tr>
+<tr data-project="makeplane/plane"><td><a href="https://github.com/makeplane/plane">plane</a><span class="owner">makeplane</span></td><td>Organize issues, cycles and project work in a shared workspace.</td></tr>
+<tr data-project="sipyourdrink-ltd/hireex"><td><a href="https://github.com/sipyourdrink-ltd/hireex">hireex</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Compare a job opening with a CV and track an application locally.</td></tr>
+<tr data-project="sipyourdrink-ltd/regularcv"><td><a href="https://github.com/sipyourdrink-ltd/regularcv">regularcv</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Build a CV in the browser and export it as a self-contained HTML file.</td></tr>
+<tr data-project="danielrosehill/Claude-Israel"><td><a href="https://github.com/danielrosehill/Claude-Israel">Claude-Israel</a><span class="owner">danielrosehill</span></td><td>Find Claude projects and builders in the Israeli developer community.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-7"><h3 id="group-7">Review agent actions</h3><table><caption class="sr-only">Review agent actions projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="agent-passport-system/agent-passport-system"><td><a href="https://github.com/agent-passport-system/agent-passport-system">agent-passport-system</a><span class="owner">agent-passport-system</span></td><td>Define which actions an agent may take on someone else&#x27;s behalf.</td></tr>
+<tr data-project="agentrust-io/trace-spec"><td><a href="https://github.com/agentrust-io/trace-spec">trace-spec</a><span class="owner">agentrust-io</span></td><td>Look up the TRACE specification when designing evidence for an agent run.</td></tr>
+<tr data-project="cosai-oasis/ws1-supply-chain"><td><a href="https://github.com/cosai-oasis/ws1-supply-chain">ws1-supply-chain</a><span class="owner">cosai-oasis</span></td><td>Review CoSAI&#x27;s work on the software supply chain for AI systems.</td></tr>
+<tr data-project="cosai-oasis/ws4-secure-design-agentic-systems"><td><a href="https://github.com/cosai-oasis/ws4-secure-design-agentic-systems">ws4-secure-design-agentic-systems</a><span class="owner">cosai-oasis</span></td><td>Consult design patterns for securing applications that delegate tasks to agents.</td></tr>
+<tr data-project="eugene1g/agent-safehouse"><td><a href="https://github.com/eugene1g/agent-safehouse">agent-safehouse</a><span class="owner">eugene1g</span></td><td>Restrict which files a coding agent can read or modify on macOS.</td></tr>
+<tr data-project="ScopeBlind/agent-governance-testvectors"><td><a href="https://github.com/ScopeBlind/agent-governance-testvectors">agent-governance-testvectors</a><span class="owner">ScopeBlind</span></td><td>Compare receipt implementations against shared conformance examples.</td></tr>
+<tr data-project="sipyourdrink-ltd/bernstein"><td><a href="https://github.com/sipyourdrink-ltd/bernstein">bernstein</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Apply rules to an agent run and inspect the resulting receipt.<details><summary>Documented · evidence</summary><p>Verify a signed receipt after an agent run with the CLI demo. A valid receipt alone cannot establish that the answer was correct.</p><p class="meta"><a href="https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781#readme">Source</a> · <a href="https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows">Workflows</a> · Apache-2.0 · v4.1.1</p></details></td></tr>
+<tr data-project="sipyourdrink-ltd/bernstein-mcp"><td><a href="https://github.com/sipyourdrink-ltd/bernstein-mcp">bernstein-mcp</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Check a Bernstein run receipt using an MCP endpoint.</td></tr>
+<tr data-project="agentrust-io/awesome-ai-governance"><td><a href="https://github.com/agentrust-io/awesome-ai-governance">awesome-ai-governance</a><span class="owner">agentrust-io</span></td><td>Find governance frameworks and standards to consult when reviewing an AI system.</td></tr>
+<tr data-project="agentrust-io/ca2a"><td><a href="https://github.com/agentrust-io/ca2a">ca2a</a><span class="owner">agentrust-io</span></td><td>Read the A2A profile for delegating a narrower set of permissions to another agent.</td></tr>
+<tr data-project="chernistry/brand-impersonation-detector"><td><a href="https://github.com/chernistry/brand-impersonation-detector">brand-impersonation-detector</a><span class="owner">chernistry · Studio</span></td><td>Gather evidence of a suspected impersonation of your brand for later review.</td></tr>
+<tr data-project="CISOfy/lynis"><td><a href="https://github.com/CISOfy/lynis">lynis</a><span class="owner">CISOfy</span></td><td>Audit the configuration of a Unix-like system you administer.</td></tr>
+<tr data-project="drduh/macOS-Security-and-Privacy-Guide"><td><a href="https://github.com/drduh/macOS-Security-and-Privacy-Guide">macOS-Security-and-Privacy-Guide</a><span class="owner">drduh</span></td><td>Review the security and privacy settings on a Mac you administer.</td></tr>
+<tr data-project="nolabs-ai/nono"><td><a href="https://github.com/nolabs-ai/nono">nono</a><span class="owner">nolabs-ai</span></td><td>Sandbox an agent and constrain its access to local resources.</td></tr>
+<tr data-project="openid/aauth"><td><a href="https://github.com/openid/aauth">aauth</a><span class="owner">openid</span></td><td>Consult the working group&#x27;s specifications for authorizing agents to act on someone&#x27;s behalf.</td></tr>
+<tr data-project="ory/hydra"><td><a href="https://github.com/ory/hydra">hydra</a><span class="owner">ory</span></td><td>Add an OAuth and OpenID Connect provider to an existing identity system.</td></tr>
+<tr data-project="sipyourdrink-ltd/bernstein-addons"><td><a href="https://github.com/sipyourdrink-ltd/bernstein-addons">bernstein-addons</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Track role-based acceptance of agent artifacts through Bernstein plugins.</td></tr>
+<tr data-project="sipyourdrink-ltd/roplu"><td><a href="https://github.com/sipyourdrink-ltd/roplu">roplu</a><span class="owner">sipyourdrink-ltd · Studio</span></td><td>Provision a temporary machine for an approved job and check its cleanup.</td></tr>
+<tr data-project="smol-machines/smolvm"><td><a href="https://github.com/smol-machines/smolvm">smolvm</a><span class="owner">smol-machines</span></td><td>Run a local agent inside an embeddable virtual machine.</td></tr>
+<tr data-project="trycua/cua"><td><a href="https://github.com/trycua/cua">cua</a><span class="owner">trycua</span></td><td>Evaluate computer-use agents in sandboxed desktop environments.</td></tr>
+<tr data-project="vaaraio/vaara"><td><a href="https://github.com/vaaraio/vaara">vaara</a><span class="owner">vaaraio</span></td><td>Evaluate agent tool calls against a policy and record the decisions.</td></tr>
+</tbody></table></section>
+<section class="directory-group" aria-labelledby="group-8"><h3 id="group-8">Run and compare models</h3><table><caption class="sr-only">Run and compare models projects</caption><thead><tr><th scope="col">Repository</th><th scope="col">What it helps with</th></tr></thead><tbody>
+<tr data-project="BerriAI/litellm"><td><a href="https://github.com/BerriAI/litellm">litellm</a><span class="owner">BerriAI</span></td><td>Call different model providers through a common API and track request costs.</td></tr>
+<tr data-project="ggml-org/llama.cpp"><td><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a><span class="owner">ggml-org</span></td><td>Run a language model locally through a C or C++ inference engine.</td></tr>
+<tr data-project="huggingface/transformers"><td><a href="https://github.com/huggingface/transformers">transformers</a><span class="owner">huggingface</span></td><td>Load model definitions for text, vision or audio tasks in Python.</td></tr>
+<tr data-project="langfuse/langfuse"><td><a href="https://github.com/langfuse/langfuse">langfuse</a><span class="owner">langfuse</span></td><td>Trace a model interaction and evaluate changes to the prompt or application.</td></tr>
+<tr data-project="mlflow/mlflow"><td><a href="https://github.com/mlflow/mlflow">mlflow</a><span class="owner">mlflow</span></td><td>Record model experiments and compare evaluation results across runs.</td></tr>
+<tr data-project="open-webui/open-webui"><td><a href="https://github.com/open-webui/open-webui">open-webui</a><span class="owner">open-webui</span></td><td>Give local or hosted models a shared web chat interface.</td></tr>
+<tr data-project="vllm-project/vllm"><td><a href="https://github.com/vllm-project/vllm">vllm</a><span class="owner">vllm-project</span></td><td>Serve language models through a dedicated inference engine.</td></tr>
+<tr data-project="deepspeedai/DeepSpeed"><td><a href="https://github.com/deepspeedai/DeepSpeed">DeepSpeed</a><span class="owner">deepspeedai</span></td><td>Distribute model training or inference across compute devices.</td></tr>
+<tr data-project="Helicone/helicone"><td><a href="https://github.com/Helicone/helicone">helicone</a><span class="owner">Helicone</span></td><td>Inspect requests sent to language models and compare experiments.</td></tr>
+<tr data-project="hiyouga/LlamaFactory"><td><a href="https://github.com/hiyouga/LlamaFactory">LlamaFactory</a><span class="owner">hiyouga</span></td><td>Fine-tune language or vision-language models with a shared training interface.</td></tr>
+<tr data-project="mudler/LocalAI"><td><a href="https://github.com/mudler/LocalAI">LocalAI</a><span class="owner">mudler</span></td><td>Serve models locally through a common API for text and other media.</td></tr>
+<tr data-project="Portkey-AI/gateway"><td><a href="https://github.com/Portkey-AI/gateway">gateway</a><span class="owner">Portkey-AI</span></td><td>Route application requests across model providers through one gateway.</td></tr>
+<tr data-project="promptfoo/promptfoo"><td><a href="https://github.com/promptfoo/promptfoo">promptfoo</a><span class="owner">promptfoo</span></td><td>Compare prompt or retrieval changes against a collection of test cases.</td></tr>
+<tr data-project="pytorch/pytorch"><td><a href="https://github.com/pytorch/pytorch">pytorch</a><span class="owner">pytorch</span></td><td>Define and train a neural network using Python tensors.</td></tr>
+<tr data-project="ray-project/ray"><td><a href="https://github.com/ray-project/ray">ray</a><span class="owner">ray-project</span></td><td>Distribute Python compute tasks across a cluster.</td></tr>
+<tr data-project="unslothai/unsloth"><td><a href="https://github.com/unslothai/unsloth">unsloth</a><span class="owner">unslothai</span></td><td>Train or run language models locally with model-specific optimizations.</td></tr>
+</tbody></table></section></div>
+    </section>
+    <aside aria-labelledby="field-note">
+      <h2 id="field-note">What survives when a workflow stops halfway?</h2>
+      <article><h3>dex</h3><p>Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage.</p><p class="meta">Documented · <a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay">Read source</a> · <a href="https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE">Sustainable Use 1.0 (core)</a></p></article>
+<article><h3>bernstein · Studio</h3><p>A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time.</p><p class="meta">Lab · <a href="https://github.com/sipyourdrink-ltd/bernstein/pull/8372">Read source</a> · <a href="https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357">Read review</a></p></article>
+      <p>To compare recovery behavior, interrupt a disposable workflow after its first write, resume it and count the writes.</p>
+    </aside>
+    <aside aria-labelledby="about">
+      <h2 id="about">About the directory</h2>
+      <p>Studio identifies projects from chernistry or Sip Your Drink. Expand an evidence note to inspect its source and recorded limits. License terms apply separately to each project.</p>
+      <p><strong>Documented</strong> links to a source describing the behavior. <strong>Lab</strong> tracks an experiment or proposal. <strong>Tried</strong> requires a recorded local run with its revision, platform and result.</p>
+    </aside>
+  </main>
+  <footer><div class="bottom"><a href="https://github.com/sipyourdrink-ltd/awesome-misfit-machines">Catalog on GitHub</a><a href="#directory">Back to directory</a></div></footer>
+  <script type="application/json" id="catalog-data">[
+  {
+    "name": "137137137/OpenDisk",
+    "url": "https://github.com/137137137/OpenDisk",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find which directories occupy space on a Mac before choosing what to move.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Give a coding agent a repository task that includes editing files and running tests.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "agent-passport-system/agent-passport-system",
+    "url": "https://github.com/agent-passport-system/agent-passport-system",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Define which actions an agent may take on someone else's behalf.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "agentrust-io/awesome-ai-governance",
+    "url": "https://github.com/agentrust-io/awesome-ai-governance",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find governance frameworks and standards to consult when reviewing an AI system.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "agentrust-io/ca2a",
+    "url": "https://github.com/agentrust-io/ca2a",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Read the A2A profile for delegating a narrower set of permissions to another agent.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "agentrust-io/trace-spec",
+    "url": "https://github.com/agentrust-io/trace-spec",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Look up the TRACE specification when designing evidence for an agent run.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "AgentWorkforce/relay",
+    "url": "https://github.com/AgentWorkforce/relay",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Coordinate coding agents that need to exchange messages during a task.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "AIAnytime/Awesome-MCP-Servers",
+    "url": "https://github.com/AIAnytime/Awesome-MCP-Servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find a Python reference implementation while evaluating MCP servers.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "airbnb/skipper",
+    "url": "https://github.com/airbnb/skipper",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Give a JVM application a workflow that can resume after an interruption.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "ajayvnkt/agent-vcr",
+    "url": "https://github.com/ajayvnkt/agent-vcr",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Record an LLM tool call as a fixture and compare later runs against it.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Combine deterministic checks and model-assisted code review in one pipeline.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "andyrewlee/awesome-agent-orchestrators",
+    "url": "https://github.com/andyrewlee/awesome-agent-orchestrators",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Compare orchestration tools before choosing how to coordinate multiple coding agents.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Work through a repository change with an interactive coding agent.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "anthropics/claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Ask a terminal agent to explain or edit files in the current repository.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "anthropics/claude-code-playground",
+    "url": "https://github.com/anthropics/claude-code-playground",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Compare real Claude Code setups and hooks shared by Anthropic's developer relations team.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "status": "Unmaintained research preview",
+    "summary": "Study how a research language couples low-level programs with correctness proofs.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "apple/container",
+    "url": "https://github.com/apple/container",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Run Linux containers in lightweight virtual machines on a Mac.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "AzuraCast/AzuraCast",
+    "url": "https://github.com/AzuraCast/AzuraCast",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Try station management in a live web demo before budgeting for a self-hosted installation. The demo cannot measure your server capacity.",
+    "evidence": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f#readme",
+    "checks": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f/.github/workflows",
+    "license": "AGPL-3.0",
+    "release": null,
+    "updated": "2026-12-18",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Explore a station's scheduling and management interface in a web demo.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "BeehiveInnovations/pal-mcp-server",
+    "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Connect a coding assistant to additional model providers through MCP.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Call different model providers through a common API and track request costs.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "browser-use/browser-use",
+    "url": "https://github.com/browser-use/browser-use",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Automate a browser task that requires interacting with the page.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "bytedance/deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Split a long research task across agent tools and sandboxed execution.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "caddyserver/caddy",
+    "url": "https://github.com/caddyserver/caddy",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Serve a website over HTTPS with automatic certificate management.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "CarnegieHall/linked-data",
+    "url": "https://github.com/CarnegieHall/linked-data",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Explore the linked data behind Carnegie Hall's performance history.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "cft0808/edict",
+    "url": "https://github.com/cft0808/edict",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Follow work handed between agents with different responsibilities in OpenClaw.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "charmbracelet/vhs",
+    "url": "https://github.com/charmbracelet/vhs",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Record a terminal demo",
+    "note": "Render a repeatable CLI walkthrough from a tape file. The renderer needs FFmpeg on the executable path.",
+    "evidence": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a#readme",
+    "checks": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a/.github/workflows",
+    "license": "MIT",
+    "release": "v2.0.1",
+    "updated": "2026-12-16",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Turn a scripted terminal session into a replayable visual walkthrough.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "chernistry/brand-impersonation-detector",
+    "url": "https://github.com/chernistry/brand-impersonation-detector",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Gather evidence of a suspected impersonation of your brand for later review.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "chernistry/coactivity",
+    "url": "https://github.com/chernistry/coactivity",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Measure how closely two activity time series move together.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "chernistry/tigra",
+    "url": "https://github.com/chernistry/tigra",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Explore your own LinkedIn connections as a local interactive map.",
+    "section": "Organize work and find people",
+    "frontPage": true
+  },
+  {
+    "name": "chernistry/trilingual-retrieval-bench",
+    "url": "https://github.com/chernistry/trilingual-retrieval-bench",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Prepare a search corpus",
+    "note": "Check Russian, Hebrew and English queries against known answers. Python 3 validates the fixtures, but scoring requires a separate retrieval engine.",
+    "evidence": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1#readme",
+    "checks": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1/.github/workflows",
+    "license": "Apache-2.0",
+    "release": null,
+    "updated": "2026-12-18",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Check retrieval results against known answers in Hebrew, Russian and English.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "CISOfy/lynis",
+    "url": "https://github.com/CISOfy/lynis",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Audit the configuration of a Unix-like system you administer.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "cline/cline",
+    "url": "https://github.com/cline/cline",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Work on a code change using an assistant in your editor or terminal.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "codebox/old-time-radio",
+    "url": "https://github.com/codebox/old-time-radio",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "See how classic radio programs can be assembled into an internet station.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "ComposioHQ/composio",
+    "url": "https://github.com/ComposioHQ/composio",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Connect an agent to application tools and manage their authentication.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "copperheadhq/copperhead",
+    "url": "https://github.com/copperheadhq/copperhead",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Explore an early coding assistant that works on KiCad circuit-board projects.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "cosai-oasis/ws1-supply-chain",
+    "url": "https://github.com/cosai-oasis/ws1-supply-chain",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Review CoSAI's work on the software supply chain for AI systems.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "cosai-oasis/ws4-secure-design-agentic-systems",
+    "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Consult design patterns for securing applications that delegate tasks to agents.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "D4Vinci/Scrapling",
+    "url": "https://github.com/D4Vinci/Scrapling",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Extract structured records from web pages you are authorized to collect.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "danielrosehill/Claude-Israel",
+    "url": "https://github.com/danielrosehill/Claude-Israel",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find Claude projects and builders in the Israeli developer community.",
+    "section": "Organize work and find people",
+    "frontPage": false
+  },
+  {
+    "name": "deepspeedai/DeepSpeed",
+    "url": "https://github.com/deepspeedai/DeepSpeed",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Distribute model training or inference across compute devices.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "dehy/heron-broadcaster",
+    "url": "https://github.com/dehy/heron-broadcaster",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Experiment with weekly music rotations and crossfades on Linux using Docker Compose. The maintainers describe it as early development.",
+    "evidence": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7#readme",
+    "checks": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7/.github/workflows",
+    "license": "AGPL-3.0",
+    "release": "v0.4.0",
+    "updated": "2026-12-18",
+    "stage": "Experimental",
+    "evidenceLevel": "Lab",
+    "summary": "Try clock-based music rotations and crossfades on a Linux broadcast host.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "docling-project/docling",
+    "url": "https://github.com/docling-project/docling",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Prepare a search corpus",
+    "note": "Convert a PDF to Markdown from the CLI to inspect reading order before indexing. Use Python 3.10 or newer.",
+    "evidence": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7#readme",
+    "checks": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7/.github/workflows",
+    "license": "MIT",
+    "release": "v2.159.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Convert a PDF to Markdown and inspect the reading order before indexing.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "dpaleka/consistency-forecasting",
+    "url": "https://github.com/dpaleka/consistency-forecasting",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Check whether a forecasting model gives consistent answers to related questions.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "drduh/macOS-Security-and-Privacy-Guide",
+    "url": "https://github.com/drduh/macOS-Security-and-Privacy-Guide",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Review the security and privacy settings on a Mac you administer.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "dtcooper/crazyarms",
+    "url": "https://github.com/dtcooper/crazyarms",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Organize playout and scheduling for an internet radio station.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "dtcooper/tomato",
+    "url": "https://github.com/dtcooper/tomato",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Test playout at an event with intermittent connectivity. The desktop client supports interruptions and still needs a Django server for setup.",
+    "evidence": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d#readme",
+    "checks": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d/.github/workflows",
+    "license": "MIT",
+    "release": "v0.14.4",
+    "updated": "2026-09-17",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Play scheduled spots at an event where the desktop client may lose connectivity.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "dzoey/RecordCheck78",
+    "url": "https://github.com/dzoey/RecordCheck78",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Check whether a 78 rpm record is already represented in the Internet Archive.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Adapt a coding agent with custom extensions, prompts and tools.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "eugene1g/agent-safehouse",
+    "url": "https://github.com/eugene1g/agent-safehouse",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Restrict which files a coding agent can read or modify on macOS.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "Eugeny/tabby",
+    "url": "https://github.com/Eugeny/tabby",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Manage terminal sessions across local shells and remote machines.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Convert content from an authorized website into a form suitable for indexing.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "fractaledmind/acidic_job",
+    "url": "https://github.com/fractaledmind/acidic_job",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Add durable, multi-step work to a Ruby application that uses Active Job.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "ggerganov/ggwave",
+    "url": "https://github.com/ggerganov/ggwave",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Transmit small messages between devices using sound.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Run a language model locally through a C or C++ inference engine.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "github/spec-kit",
+    "url": "https://github.com/github/spec-kit",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Write a specification to guide and review a software implementation.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "google-gemini/gemini-cli",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Work on a repository with Gemini in a terminal session.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "gravitl/netmaker",
+    "url": "https://github.com/gravitl/netmaker",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Build an overlay network that connects machines using WireGuard.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "GyulyVGC/sniffnet",
+    "url": "https://github.com/GyulyVGC/sniffnet",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Watch which applications and hosts are generating network traffic.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "hashicorp/terraform",
+    "url": "https://github.com/hashicorp/terraform",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Describe infrastructure changes in configuration and inspect the plan before applying it.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "Helicone/helicone",
+    "url": "https://github.com/Helicone/helicone",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Inspect requests sent to language models and compare experiments.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "helrond/staticAid",
+    "url": "https://github.com/helrond/staticAid",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Publish archival descriptions from JSON as a static Jekyll site.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "hiyouga/LlamaFactory",
+    "url": "https://github.com/hiyouga/LlamaFactory",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Fine-tune language or vision-language models with a shared training interface.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "huggingface/transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Load model definitions for text, vision or audio tasks in Python.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "imran-siddique/Architecting-at-Scale",
+    "url": "https://github.com/imran-siddique/Architecting-at-Scale",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find the code and design notes for a chapter of Architecting at Scale.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Build a retrieval workflow that grounds answers in a document collection.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Manage application credentials and certificates across environments.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "Itshardtofindagoodname/Tornedo",
+    "url": "https://github.com/Itshardtofindagoodname/Tornedo",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Find and download a publicly distributed torrent from a terminal.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "Jtekkk/spun-on-wax",
+    "url": "https://github.com/Jtekkk/spun-on-wax",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Recreate the sound of wax cylinder recordings with an audio plugin.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "juantoledo/shortwave-atlas",
+    "url": "https://github.com/juantoledo/shortwave-atlas",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Tune a supported shortwave radio and locate the transmitter on a map.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "kobomarun/flowlite-mcp-bridge",
+    "url": "https://github.com/kobomarun/flowlite-mcp-bridge",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Expose an existing FlowLite workflow as an MCP tool.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "kubeshark/kubeshark",
+    "url": "https://github.com/kubeshark/kubeshark",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Inspect network traffic in the context of your own Kubernetes workloads.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "langchain-ai/langgraph",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Represent an agent workflow as a graph of steps and transitions.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "langfuse/langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Trace a model interaction and evaluate changes to the prompt or application.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "lirantal/awesome-opensource-israel",
+    "url": "https://github.com/lirantal/awesome-opensource-israel",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Discover open-source software and contributors in the Israeli developer community.",
+    "section": "Organize work and find people",
+    "frontPage": true
+  },
+  {
+    "name": "louislam/uptime-kuma",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Monitor a service",
+    "note": "Set an HTTP monitor with a notification channel using Docker Compose. A successful response alone cannot verify a checkout.",
+    "evidence": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3#readme",
+    "checks": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3/.github/workflows",
+    "license": "MIT",
+    "release": "2.5.13",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Monitor an HTTP endpoint and choose where to send downtime notifications.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "makeplane/plane",
+    "url": "https://github.com/makeplane/plane",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Organize issues, cycles and project work in a shared workspace.",
+    "section": "Organize work and find people",
+    "frontPage": true
+  },
+  {
+    "name": "Max070/cellgraph",
+    "url": "https://github.com/Max070/cellgraph",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Trace spreadsheet formula dependencies before changing an input cell.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "mem0ai/mem0",
+    "url": "https://github.com/mem0ai/mem0",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Keep selected context available to an agent across conversations.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "MengTo/threeui",
+    "url": "https://github.com/MengTo/threeui",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Inspect interactive UI components and their community source code.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "MicheleNuijten/statcheck-web",
+    "url": "https://github.com/MicheleNuijten/statcheck-web",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Check whether the p-values in a paper agree with its reported test statistics.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "microsoft/markitdown",
+    "url": "https://github.com/microsoft/markitdown",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Convert office files and other documents into Markdown for inspection.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "microsoft/playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Test a browser flow",
+    "note": "Replay a checkout across Chromium, Firefox and WebKit with one test API. Install the matching browser binaries first.",
+    "evidence": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671#readme",
+    "checks": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v1.66.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Run the same browser test against Chromium, Firefox and WebKit.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "milvus-io/milvus",
+    "url": "https://github.com/milvus-io/milvus",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Index vectors and retrieve nearest neighbors for a search application.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Record model experiments and compare evaluation results across runs.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "modelcontextprotocol/servers",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Study the reference servers when connecting a new tool through MCP.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "momenbasel/PureMac",
+    "url": "https://github.com/momenbasel/PureMac",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Review and clean up unwanted files on a Mac.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "mudler/LocalAI",
+    "url": "https://github.com/mudler/LocalAI",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Serve models locally through a common API for text and other media.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "netbirdio/netbird",
+    "url": "https://github.com/netbirdio/netbird",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Connect team devices through a private network with identity-based access.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "nillebco/varda",
+    "url": "https://github.com/nillebco/varda",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Track Markdown tasks across repositories and run them with a configured agent.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "nolabs-ai/nono",
+    "url": "https://github.com/nolabs-ai/nono",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Sandbox an agent and constrain its access to local resources.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "ntsc-rs/ntsc-rs",
+    "url": "https://github.com/ntsc-rs/ntsc-rs",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Apply analog tape artifacts to digital footage in a video editor.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "omlahore/RemoveMacAI",
+    "url": "https://github.com/omlahore/RemoveMacAI",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Manage Apple Intelligence settings and locally installed model files on a Mac.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "open-webui/open-webui",
+    "url": "https://github.com/open-webui/open-webui",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Give local or hosted models a shared web chat interface.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "openbroadcaster/observer",
+    "url": "https://github.com/openbroadcaster/observer",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Schedule programs and manage a station's media library and playout.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Convert complex PDFs and office files into Markdown or JSON for downstream processing.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "OpenHands/OpenHands",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Delegate a software task to an agent that works in a development environment.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "openid/aauth",
+    "url": "https://github.com/openid/aauth",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Consult the working group's specifications for authorizing agents to act on someone's behalf.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "ory/hydra",
+    "url": "https://github.com/ory/hydra",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Add an OAuth and OpenID Connect provider to an existing identity system.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "OthmanAdi/commit-fm",
+    "url": "https://github.com/OthmanAdi/commit-fm",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Display GitHub activity as a radio-style now-playing banner in a profile README.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "paplessix/cadillac-radio",
+    "url": "https://github.com/paplessix/cadillac-radio",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Explore AM demodulation by adjusting an interactive radio circuit.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
+  },
+  {
+    "name": "pathwaycom/pathway",
+    "url": "https://github.com/pathwaycom/pathway",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Build a Python data pipeline that updates as new events arrive.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "Portkey-AI/gateway",
+    "url": "https://github.com/Portkey-AI/gateway",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Route application requests across model providers through one gateway.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "PrefectHQ/fastmcp",
+    "url": "https://github.com/PrefectHQ/fastmcp",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Build an MCP server or client in Python.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "promptfoo/promptfoo",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Compare prompt or retrieval changes against a collection of test cases.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "pytorch/pytorch",
+    "url": "https://github.com/pytorch/pytorch",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Define and train a neural network using Python tensors.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "ray-project/ray",
+    "url": "https://github.com/ray-project/ray",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Distribute Python compute tasks across a cluster.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "run-llama/llama_index",
+    "url": "https://github.com/run-llama/llama_index",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Prepare documents for a retrieval-based application.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Browse MCP servers by the tools and resources they expose.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "savonet/liquidsoap",
+    "url": "https://github.com/savonet/liquidsoap",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Compose stream transformations in a script when a preset falls short. Choose a binary for your operating system and check the available operators.",
+    "evidence": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1#readme",
+    "checks": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1/.github/workflows",
+    "license": "GPL-2.0",
+    "release": "v2.4.7",
+    "updated": "2026-12-17",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Script how audio sources are selected and transformed into a broadcast stream.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "ScopeBlind/agent-governance-testvectors",
+    "url": "https://github.com/ScopeBlind/agent-governance-testvectors",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Compare receipt implementations against shared conformance examples.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "sharkdp/fd",
+    "url": "https://github.com/sharkdp/fd",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Prepare a search corpus",
+    "note": "Collect files by extension before indexing. Hidden and ignored files are skipped by default.",
+    "evidence": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811#readme",
+    "checks": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v10.5.2",
+    "updated": "2026-12-13",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Find files by extension or path before assembling a corpus.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "SigNoz/signoz",
+    "url": "https://github.com/SigNoz/signoz",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Correlate application traces, metrics and logs collected through OpenTelemetry.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/andantino-community",
+    "url": "https://github.com/sipyourdrink-ltd/andantino-community",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Find an exact quote offline in local PDFs and open the source on an Apple Silicon Mac.",
+    "section": "Find and check data",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Review an agent run",
+    "note": "Verify a signed receipt after an agent run with the CLI demo. A valid receipt alone cannot establish that the answer was correct.",
+    "evidence": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781#readme",
+    "checks": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v4.1.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "story": "What survives when a workflow stops halfway?",
+    "caseNote": "A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time.",
+    "caseEvidence": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372",
+    "caseLevel": "Lab",
+    "review": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357",
+    "summary": "Apply rules to an agent run and inspect the resulting receipt.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein-addons",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein-addons",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Track role-based acceptance of agent artifacts through Bernstein plugins.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein-mcp",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein-mcp",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Check a Bernstein run receipt using an MCP endpoint.",
+    "section": "Review agent actions",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/ci",
+    "url": "https://github.com/sipyourdrink-ltd/ci",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Reuse the studio's GitHub Actions workflows across repositories.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "sipyourdrink-ltd/hireex",
+    "url": "https://github.com/sipyourdrink-ltd/hireex",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Compare a job opening with a CV and track an application locally.",
+    "section": "Organize work and find people",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/patefona",
+    "url": "https://github.com/sipyourdrink-ltd/patefona",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Run a radio station",
+    "note": "Generate a schedule from five fixture tracks using standard Python. This offline check exercises scheduling only.",
+    "evidence": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c#readme",
+    "checks": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v1.1.0",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "summary": "Generate a broadcast schedule from five sample tracks before setting up a stream.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/regularcv",
+    "url": "https://github.com/sipyourdrink-ltd/regularcv",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Build a CV in the browser and export it as a self-contained HTML file.",
+    "section": "Organize work and find people",
+    "frontPage": true
+  },
+  {
+    "name": "sipyourdrink-ltd/roplu",
+    "url": "https://github.com/sipyourdrink-ltd/roplu",
+    "topics": [
+      "Agent Governance & Security",
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Provision a temporary machine for an approved job and check its cleanup.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "sipyourdrink-ltd/segue",
+    "url": "https://github.com/sipyourdrink-ltd/segue",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Carry a handoff summary into the next Claude Code context after compaction.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "sipyourdrink-ltd/yople",
+    "url": "https://github.com/sipyourdrink-ltd/yople",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "summary": "Assign responsibilities and review work shared by people and agents.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "smol-machines/smolvm",
+    "url": "https://github.com/smol-machines/smolvm",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Run a local agent inside an embeddable virtual machine.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "SokratisVidros/pg-workflows",
+    "url": "https://github.com/SokratisVidros/pg-workflows",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Save TypeScript workflow steps in Postgres so a retry skips completed work.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "standardagents/dmux",
+    "url": "https://github.com/standardagents/dmux",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Organize coding agent sessions around separate Git worktrees.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "strukto-ai/mirage",
+    "url": "https://github.com/strukto-ai/mirage",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Present connected storage to an agent through a virtual filesystem and terminal.",
+    "section": "Connect tools to agents",
+    "frontPage": false
+  },
+  {
+    "name": "supabase/supabase",
+    "url": "https://github.com/supabase/supabase",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Build an application around a managed Postgres database and associated services.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "superdurable/dex",
+    "url": "https://github.com/superdurable/dex",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "status": "Source available · reference only",
+    "license": "Sustainable Use 1.0 (core)",
+    "licenseUrl": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE",
+    "evidence": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay",
+    "evidenceLevel": "Documented",
+    "story": "What survives when a workflow stops halfway?",
+    "caseNote": "Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage.",
+    "summary": "Study how a workflow resumes after a completed step has been recorded.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "SWE-agent/SWE-agent",
+    "url": "https://github.com/SWE-agent/SWE-agent",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Give a coding agent a GitHub issue to investigate and propose a fix.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "tauri-apps/tauri",
+    "url": "https://github.com/tauri-apps/tauri",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Package a web frontend as a desktop or mobile application.",
+    "section": "Build and test software",
+    "frontPage": true
+  },
+  {
+    "name": "TensorBlock/awesome-mcp-servers",
+    "url": "https://github.com/TensorBlock/awesome-mcp-servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Inspect server profiles and configuration previews before connecting an MCP tool.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "tkem/mopidy-internetarchive",
+    "url": "https://github.com/tkem/mopidy-internetarchive",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Play recordings from the Internet Archive in Mopidy.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
+  },
+  {
+    "name": "tonsky/FiraCode",
+    "url": "https://github.com/tonsky/FiraCode",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Set programming ligatures in a monospaced editor font.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "trailofbits/algo",
+    "url": "https://github.com/trailofbits/algo",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Set up a personal VPN on a cloud machine.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "trycua/cua",
+    "url": "https://github.com/trycua/cua",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Evaluate computer-use agents in sandboxed desktop environments.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "umami-software/umami",
+    "url": "https://github.com/umami-software/umami",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Measure visits and conversions for a website you operate.",
+    "section": "Operate services",
+    "frontPage": false
+  },
+  {
+    "name": "unclecode/crawl4ai",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Extract content from permitted pages for a search or document pipeline.",
+    "section": "Find and check data",
+    "frontPage": false
+  },
+  {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Train or run language models locally with model-specific optimizations.",
+    "section": "Run and compare models",
+    "frontPage": false
+  },
+  {
+    "name": "upstash/context7",
+    "url": "https://github.com/upstash/context7",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Look up current library documentation while working with a coding agent.",
+    "section": "Connect tools to agents",
+    "frontPage": true
+  },
+  {
+    "name": "vaaraio/vaara",
+    "url": "https://github.com/vaaraio/vaara",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Evaluate agent tool calls against a policy and record the decisions.",
+    "section": "Review agent actions",
+    "frontPage": false
+  },
+  {
+    "name": "vectordotdev/vector",
+    "url": "https://github.com/vectordotdev/vector",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Collect, transform and route logs and other observability events.",
+    "section": "Operate services",
+    "frontPage": true
+  },
+  {
+    "name": "vercel-labs/agent-browser",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Control browser interactions from an agent-facing command line.",
+    "section": "Build and test software",
+    "frontPage": false
+  },
+  {
+    "name": "vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Serve language models through a dedicated inference engine.",
+    "section": "Run and compare models",
+    "frontPage": true
+  },
+  {
+    "name": "warpdotdev/warp",
+    "url": "https://github.com/warpdotdev/warp",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "summary": "Work with a coding assistant inside a terminal-based development environment.",
+    "section": "Build and test software",
+    "frontPage": false
+  }
+]</script>
+  <script>
+    const projects = JSON.parse(document.getElementById("catalog-data").textContent);
+    const form = document.getElementById("filters");
+    const query = document.getElementById("query");
+    const task = document.getElementById("task");
+    const topic = document.getElementById("topic");
+    const collection = document.getElementById("collection");
+    const count = document.getElementById("count");
+    const empty = document.getElementById("empty");
+    const reset = document.getElementById("reset");
+
+    function matchesCollection(project, choice) {
+      if (choice === "lab") return project.evidenceLevel === "Lab" || project.caseLevel === "Lab";
+      return !choice || Boolean(project[choice]);
+    }
+
+    const byName = new Map(projects.map(project => [project.name, project]));
+    const sections = Array.from(document.querySelectorAll(".directory-group"), section => ({
+      section,
+      entries: Array.from(section.querySelectorAll("tr[data-project]"), row => {
+        const project = byName.get(row.dataset.project);
+        const text = [project.name, project.summary, project.section, project.task, project.note,
+          ...project.topics, project.evidenceLevel, project.story, project.caseNote, project.status,
+          project.license, project.studio ? "studio" : ""].filter(Boolean).join(" ").toLowerCase();
+        return { row, project, text };
+      })
+    }));
+
+    function applyFilters() {
+      const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const { section, entries } of sections) {
+        let visible = 0;
+        for (const { row, project, text } of entries) {
+          const matches = terms.every(term => text.includes(term))
+            && (!task.value || project.section === task.value || project.task === task.value)
+            && (!topic.value || project.topics.includes(topic.value))
+            && matchesCollection(project, collection.value);
+          row.hidden = !matches;
+          if (matches) visible++;
+        }
+        section.hidden = visible === 0;
+        total += visible;
+      }
+      count.textContent = total === projects.length
+        ? total + " projects"
+        : total + " of " + projects.length + " projects";
+      empty.hidden = total > 0;
+      reset.disabled = !query.value && !task.value && !topic.value && !collection.value;
+    }
+    form.hidden = false;
+    form.addEventListener("input", applyFilters);
+    form.addEventListener("submit", event => event.preventDefault());
+    form.addEventListener("reset", event => {
+      event.preventDefault();
+      for (const field of [query, task, topic, collection]) field.value = "";
+      applyFilters();
+      query.focus();
+    });
+    window.addEventListener("pageshow", applyFilters);
+    applyFilters();
+  </script>
+</body>
+</html>

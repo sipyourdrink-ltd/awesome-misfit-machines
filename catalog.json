@@ -6,7 +6,10 @@
       "Architecture & Developer Tools"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find which directories occupy space on a Mac before choosing what to move.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "aaif-goose/goose",
@@ -15,7 +18,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Give a coding agent a repository task that includes editing files and running tests.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "agent-passport-system/agent-passport-system",
@@ -24,7 +30,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Define which actions an agent may take on someone else's behalf.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "agentrust-io/awesome-ai-governance",
@@ -33,7 +42,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find governance frameworks and standards to consult when reviewing an AI system.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "agentrust-io/ca2a",
@@ -42,7 +54,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Read the A2A profile for delegating a narrower set of permissions to another agent.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "agentrust-io/trace-spec",
@@ -51,7 +66,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Look up the TRACE specification when designing evidence for an agent run.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "AgentWorkforce/relay",
@@ -60,7 +78,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Coordinate coding agents that need to exchange messages during a task.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "AIAnytime/Awesome-MCP-Servers",
@@ -69,7 +90,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find a Python reference implementation while evaluating MCP servers.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "airbnb/skipper",
@@ -78,7 +102,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Give a JVM application a workflow that can resume after an interruption.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "ajayvnkt/agent-vcr",
@@ -87,7 +114,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Record an LLM tool call as a fixture and compare later runs against it.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "alibaba/open-code-review",
@@ -96,7 +126,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Combine deterministic checks and model-assisted code review in one pipeline.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "andyrewlee/awesome-agent-orchestrators",
@@ -105,7 +138,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Compare orchestration tools before choosing how to coordinate multiple coding agents.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "anomalyco/opencode",
@@ -114,7 +150,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Work through a repository change with an interactive coding agent.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "anthropics/claude-code",
@@ -123,7 +162,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Ask a terminal agent to explain or edit files in the current repository.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "anthropics/claude-code-playground",
@@ -132,7 +174,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Compare real Claude Code setups and hooks shared by Anthropic's developer relations team.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "anthropics/rattle",
@@ -142,7 +187,10 @@
     ],
     "source": "Stars",
     "studio": false,
-    "status": "Unmaintained research preview"
+    "status": "Unmaintained research preview",
+    "summary": "Study how a research language couples low-level programs with correctness proofs.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "apple/container",
@@ -151,7 +199,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Run Linux containers in lightweight virtual machines on a Mac.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "AzuraCast/AzuraCast",
@@ -169,7 +220,10 @@
     "release": null,
     "updated": "2026-12-18",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Explore a station's scheduling and management interface in a web demo.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "BeehiveInnovations/pal-mcp-server",
@@ -178,7 +232,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Connect a coding assistant to additional model providers through MCP.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "BerriAI/litellm",
@@ -187,7 +244,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Call different model providers through a common API and track request costs.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "browser-use/browser-use",
@@ -196,7 +256,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Automate a browser task that requires interacting with the page.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "bytedance/deer-flow",
@@ -205,7 +268,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Split a long research task across agent tools and sandboxed execution.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "caddyserver/caddy",
@@ -214,7 +280,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Serve a website over HTTPS with automatic certificate management.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "CarnegieHall/linked-data",
@@ -223,7 +292,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Explore the linked data behind Carnegie Hall's performance history.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "cft0808/edict",
@@ -232,7 +304,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Follow work handed between agents with different responsibilities in OpenClaw.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "charmbracelet/vhs",
@@ -250,7 +325,10 @@
     "release": "v2.0.1",
     "updated": "2026-12-16",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Turn a scripted terminal session into a replayable visual walkthrough.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "chernistry/brand-impersonation-detector",
@@ -259,7 +337,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Gather evidence of a suspected impersonation of your brand for later review.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "chernistry/coactivity",
@@ -268,7 +349,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Measure how closely two activity time series move together.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "chernistry/tigra",
@@ -277,7 +361,10 @@
       "Careers & Networking"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Explore your own LinkedIn connections as a local interactive map.",
+    "section": "Organize work and find people",
+    "frontPage": true
   },
   {
     "name": "chernistry/trilingual-retrieval-bench",
@@ -295,7 +382,10 @@
     "release": null,
     "updated": "2026-12-18",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Check retrieval results against known answers in Hebrew, Russian and English.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "CISOfy/lynis",
@@ -304,7 +394,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Audit the configuration of a Unix-like system you administer.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "cline/cline",
@@ -313,7 +406,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Work on a code change using an assistant in your editor or terminal.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "codebox/old-time-radio",
@@ -322,7 +418,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "See how classic radio programs can be assembled into an internet station.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "ComposioHQ/composio",
@@ -331,7 +430,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Connect an agent to application tools and manage their authentication.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "copperheadhq/copperhead",
@@ -340,7 +442,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Explore an early coding assistant that works on KiCad circuit-board projects.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "cosai-oasis/ws1-supply-chain",
@@ -349,7 +454,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Review CoSAI's work on the software supply chain for AI systems.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "cosai-oasis/ws4-secure-design-agentic-systems",
@@ -358,7 +466,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Consult design patterns for securing applications that delegate tasks to agents.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "D4Vinci/Scrapling",
@@ -367,7 +478,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Extract structured records from web pages you are authorized to collect.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "danielrosehill/Claude-Israel",
@@ -376,7 +490,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find Claude projects and builders in the Israeli developer community.",
+    "section": "Organize work and find people",
+    "frontPage": false
   },
   {
     "name": "deepspeedai/DeepSpeed",
@@ -385,7 +502,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Distribute model training or inference across compute devices.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "dehy/heron-broadcaster",
@@ -403,7 +523,10 @@
     "release": "v0.4.0",
     "updated": "2026-12-18",
     "stage": "Experimental",
-    "evidenceLevel": "Lab"
+    "evidenceLevel": "Lab",
+    "summary": "Try clock-based music rotations and crossfades on a Linux broadcast host.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "docling-project/docling",
@@ -421,7 +544,10 @@
     "release": "v2.159.1",
     "updated": "2026-12-19",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Convert a PDF to Markdown and inspect the reading order before indexing.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "dpaleka/consistency-forecasting",
@@ -430,7 +556,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Check whether a forecasting model gives consistent answers to related questions.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "drduh/macOS-Security-and-Privacy-Guide",
@@ -439,7 +568,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Review the security and privacy settings on a Mac you administer.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "dtcooper/crazyarms",
@@ -448,7 +580,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Organize playout and scheduling for an internet radio station.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "dtcooper/tomato",
@@ -466,7 +601,10 @@
     "release": "v0.14.4",
     "updated": "2026-09-17",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Play scheduled spots at an event where the desktop client may lose connectivity.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "dzoey/RecordCheck78",
@@ -475,7 +613,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Check whether a 78 rpm record is already represented in the Internet Archive.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "earendil-works/pi",
@@ -484,7 +625,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Adapt a coding agent with custom extensions, prompts and tools.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "eugene1g/agent-safehouse",
@@ -493,7 +637,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Restrict which files a coding agent can read or modify on macOS.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "Eugeny/tabby",
@@ -502,7 +649,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Manage terminal sessions across local shells and remote machines.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "firecrawl/firecrawl",
@@ -511,7 +661,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Convert content from an authorized website into a form suitable for indexing.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "fractaledmind/acidic_job",
@@ -520,7 +673,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Add durable, multi-step work to a Ruby application that uses Active Job.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "ggerganov/ggwave",
@@ -529,7 +685,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Transmit small messages between devices using sound.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "ggml-org/llama.cpp",
@@ -538,7 +697,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Run a language model locally through a C or C++ inference engine.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "github/spec-kit",
@@ -547,7 +709,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Write a specification to guide and review a software implementation.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "google-gemini/gemini-cli",
@@ -556,7 +721,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Work on a repository with Gemini in a terminal session.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "gravitl/netmaker",
@@ -565,7 +733,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Build an overlay network that connects machines using WireGuard.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "GyulyVGC/sniffnet",
@@ -574,7 +745,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Watch which applications and hosts are generating network traffic.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "hashicorp/terraform",
@@ -583,7 +757,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Describe infrastructure changes in configuration and inspect the plan before applying it.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "Helicone/helicone",
@@ -592,7 +769,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Inspect requests sent to language models and compare experiments.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "helrond/staticAid",
@@ -601,7 +781,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Publish archival descriptions from JSON as a static Jekyll site.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "hiyouga/LlamaFactory",
@@ -610,7 +793,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Fine-tune language or vision-language models with a shared training interface.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "huggingface/transformers",
@@ -619,7 +805,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Load model definitions for text, vision or audio tasks in Python.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "imran-siddique/Architecting-at-Scale",
@@ -628,7 +817,10 @@
       "Architecture & Developer Tools"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find the code and design notes for a chapter of Architecting at Scale.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "infiniflow/ragflow",
@@ -637,7 +829,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Build a retrieval workflow that grounds answers in a document collection.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "Infisical/infisical",
@@ -646,7 +841,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Manage application credentials and certificates across environments.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "Itshardtofindagoodname/Tornedo",
@@ -655,7 +853,10 @@
       "Architecture & Developer Tools"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Find and download a publicly distributed torrent from a terminal.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "Jtekkk/spun-on-wax",
@@ -664,7 +865,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Recreate the sound of wax cylinder recordings with an audio plugin.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "juantoledo/shortwave-atlas",
@@ -673,7 +877,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Tune a supported shortwave radio and locate the transmitter on a map.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "kobomarun/flowlite-mcp-bridge",
@@ -682,7 +889,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Expose an existing FlowLite workflow as an MCP tool.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "kubeshark/kubeshark",
@@ -691,7 +901,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Inspect network traffic in the context of your own Kubernetes workloads.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "langchain-ai/langgraph",
@@ -700,7 +913,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Represent an agent workflow as a graph of steps and transitions.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "langfuse/langfuse",
@@ -709,7 +925,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Trace a model interaction and evaluate changes to the prompt or application.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "lirantal/awesome-opensource-israel",
@@ -718,7 +937,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Discover open-source software and contributors in the Israeli developer community.",
+    "section": "Organize work and find people",
+    "frontPage": true
   },
   {
     "name": "louislam/uptime-kuma",
@@ -736,7 +958,10 @@
     "release": "2.5.13",
     "updated": "2026-12-19",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Monitor an HTTP endpoint and choose where to send downtime notifications.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "makeplane/plane",
@@ -745,7 +970,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Organize issues, cycles and project work in a shared workspace.",
+    "section": "Organize work and find people",
+    "frontPage": true
   },
   {
     "name": "Max070/cellgraph",
@@ -754,7 +982,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Trace spreadsheet formula dependencies before changing an input cell.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "mem0ai/mem0",
@@ -763,7 +994,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Keep selected context available to an agent across conversations.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "MengTo/threeui",
@@ -772,7 +1006,10 @@
       "Architecture & Developer Tools"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Inspect interactive UI components and their community source code.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "MicheleNuijten/statcheck-web",
@@ -781,7 +1018,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Check whether the p-values in a paper agree with its reported test statistics.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "microsoft/markitdown",
@@ -790,7 +1030,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Convert office files and other documents into Markdown for inspection.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "microsoft/playwright",
@@ -808,7 +1051,10 @@
     "release": "v1.66.1",
     "updated": "2026-12-19",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Run the same browser test against Chromium, Firefox and WebKit.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "milvus-io/milvus",
@@ -817,7 +1063,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Index vectors and retrieve nearest neighbors for a search application.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "mlflow/mlflow",
@@ -826,7 +1075,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Record model experiments and compare evaluation results across runs.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "modelcontextprotocol/servers",
@@ -835,7 +1087,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Study the reference servers when connecting a new tool through MCP.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "momenbasel/PureMac",
@@ -844,7 +1099,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Review and clean up unwanted files on a Mac.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "mudler/LocalAI",
@@ -853,7 +1111,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Serve models locally through a common API for text and other media.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "netbirdio/netbird",
@@ -862,7 +1123,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Connect team devices through a private network with identity-based access.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "nillebco/varda",
@@ -871,7 +1135,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Track Markdown tasks across repositories and run them with a configured agent.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "nolabs-ai/nono",
@@ -880,7 +1147,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Sandbox an agent and constrain its access to local resources.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "ntsc-rs/ntsc-rs",
@@ -889,7 +1159,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Apply analog tape artifacts to digital footage in a video editor.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "omlahore/RemoveMacAI",
@@ -898,7 +1171,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Manage Apple Intelligence settings and locally installed model files on a Mac.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "open-webui/open-webui",
@@ -907,7 +1183,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Give local or hosted models a shared web chat interface.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "openbroadcaster/observer",
@@ -916,7 +1195,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Schedule programs and manage a station's media library and playout.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "opendatalab/MinerU",
@@ -925,7 +1207,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Convert complex PDFs and office files into Markdown or JSON for downstream processing.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "OpenHands/OpenHands",
@@ -934,7 +1219,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Delegate a software task to an agent that works in a development environment.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "openid/aauth",
@@ -943,7 +1231,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Consult the working group's specifications for authorizing agents to act on someone's behalf.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "ory/hydra",
@@ -952,7 +1243,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Add an OAuth and OpenID Connect provider to an existing identity system.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "OthmanAdi/commit-fm",
@@ -961,7 +1255,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Display GitHub activity as a radio-style now-playing banner in a profile README.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "paplessix/cadillac-radio",
@@ -970,7 +1267,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Explore AM demodulation by adjusting an interactive radio circuit.",
+    "section": "Make radio and explore recordings",
+    "frontPage": false
   },
   {
     "name": "pathwaycom/pathway",
@@ -979,7 +1279,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Build a Python data pipeline that updates as new events arrive.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "Portkey-AI/gateway",
@@ -988,7 +1291,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Route application requests across model providers through one gateway.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "PrefectHQ/fastmcp",
@@ -997,7 +1303,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Build an MCP server or client in Python.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "promptfoo/promptfoo",
@@ -1006,7 +1315,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Compare prompt or retrieval changes against a collection of test cases.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "pytorch/pytorch",
@@ -1015,7 +1327,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Define and train a neural network using Python tensors.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "ray-project/ray",
@@ -1024,7 +1339,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Distribute Python compute tasks across a cluster.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "run-llama/llama_index",
@@ -1033,7 +1351,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Prepare documents for a retrieval-based application.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "Sagargupta16/awesome-mcp-servers",
@@ -1042,7 +1363,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Browse MCP servers by the tools and resources they expose.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "savonet/liquidsoap",
@@ -1060,7 +1384,10 @@
     "release": "v2.4.7",
     "updated": "2026-12-17",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Script how audio sources are selected and transformed into a broadcast stream.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "ScopeBlind/agent-governance-testvectors",
@@ -1069,7 +1396,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Compare receipt implementations against shared conformance examples.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "sharkdp/fd",
@@ -1087,7 +1417,10 @@
     "release": "v10.5.2",
     "updated": "2026-12-13",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Find files by extension or path before assembling a corpus.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "SigNoz/signoz",
@@ -1096,7 +1429,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Correlate application traces, metrics and logs collected through OpenTelemetry.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/andantino-community",
@@ -1105,7 +1441,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Find an exact quote offline in local PDFs and open the source on an Apple Silicon Mac.",
+    "section": "Find and check data",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/bernstein",
@@ -1128,7 +1467,10 @@
     "caseNote": "A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time.",
     "caseEvidence": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372",
     "caseLevel": "Lab",
-    "review": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357"
+    "review": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357",
+    "summary": "Apply rules to an agent run and inspect the resulting receipt.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/bernstein-addons",
@@ -1137,7 +1479,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Track role-based acceptance of agent artifacts through Bernstein plugins.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "sipyourdrink-ltd/bernstein-mcp",
@@ -1146,7 +1491,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Check a Bernstein run receipt using an MCP endpoint.",
+    "section": "Review agent actions",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/ci",
@@ -1155,7 +1503,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Reuse the studio's GitHub Actions workflows across repositories.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "sipyourdrink-ltd/hireex",
@@ -1164,7 +1515,10 @@
       "Careers & Networking"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Compare a job opening with a CV and track an application locally.",
+    "section": "Organize work and find people",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/patefona",
@@ -1182,7 +1536,10 @@
     "release": "v1.1.0",
     "updated": "2026-12-19",
     "stage": "Guide",
-    "evidenceLevel": "Documented"
+    "evidenceLevel": "Documented",
+    "summary": "Generate a broadcast schedule from five sample tracks before setting up a stream.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/regularcv",
@@ -1191,7 +1548,10 @@
       "Careers & Networking"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Build a CV in the browser and export it as a self-contained HTML file.",
+    "section": "Organize work and find people",
+    "frontPage": true
   },
   {
     "name": "sipyourdrink-ltd/roplu",
@@ -1201,7 +1561,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Provision a temporary machine for an approved job and check its cleanup.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "sipyourdrink-ltd/segue",
@@ -1210,7 +1573,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Carry a handoff summary into the next Claude Code context after compaction.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "sipyourdrink-ltd/yople",
@@ -1219,7 +1585,10 @@
       "AI Agent Protocols & Tooling"
     ],
     "source": "Stars",
-    "studio": true
+    "studio": true,
+    "summary": "Assign responsibilities and review work shared by people and agents.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "smol-machines/smolvm",
@@ -1228,7 +1597,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Run a local agent inside an embeddable virtual machine.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "SokratisVidros/pg-workflows",
@@ -1237,7 +1609,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Save TypeScript workflow steps in Postgres so a retry skips completed work.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "standardagents/dmux",
@@ -1246,7 +1621,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Organize coding agent sessions around separate Git worktrees.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "strukto-ai/mirage",
@@ -1255,7 +1633,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Present connected storage to an agent through a virtual filesystem and terminal.",
+    "section": "Connect tools to agents",
+    "frontPage": false
   },
   {
     "name": "supabase/supabase",
@@ -1264,7 +1645,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Build an application around a managed Postgres database and associated services.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "superdurable/dex",
@@ -1280,7 +1664,10 @@
     "evidence": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay",
     "evidenceLevel": "Documented",
     "story": "What survives when a workflow stops halfway?",
-    "caseNote": "Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage."
+    "caseNote": "Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage.",
+    "summary": "Study how a workflow resumes after a completed step has been recorded.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "SWE-agent/SWE-agent",
@@ -1289,7 +1676,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Give a coding agent a GitHub issue to investigate and propose a fix.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "tauri-apps/tauri",
@@ -1298,7 +1688,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Package a web frontend as a desktop or mobile application.",
+    "section": "Build and test software",
+    "frontPage": true
   },
   {
     "name": "TensorBlock/awesome-mcp-servers",
@@ -1307,7 +1700,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Inspect server profiles and configuration previews before connecting an MCP tool.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "tkem/mopidy-internetarchive",
@@ -1316,7 +1712,10 @@
       "Media"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Play recordings from the Internet Archive in Mopidy.",
+    "section": "Make radio and explore recordings",
+    "frontPage": true
   },
   {
     "name": "tonsky/FiraCode",
@@ -1325,7 +1724,10 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Set programming ligatures in a monospaced editor font.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "trailofbits/algo",
@@ -1334,7 +1736,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Set up a personal VPN on a cloud machine.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "trycua/cua",
@@ -1343,7 +1748,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Evaluate computer-use agents in sandboxed desktop environments.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "umami-software/umami",
@@ -1352,7 +1760,10 @@
       "Architecture & Developer Tools"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Measure visits and conversions for a website you operate.",
+    "section": "Operate services",
+    "frontPage": false
   },
   {
     "name": "unclecode/crawl4ai",
@@ -1361,7 +1772,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Extract content from permitted pages for a search or document pipeline.",
+    "section": "Find and check data",
+    "frontPage": false
   },
   {
     "name": "unslothai/unsloth",
@@ -1370,7 +1784,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Train or run language models locally with model-specific optimizations.",
+    "section": "Run and compare models",
+    "frontPage": false
   },
   {
     "name": "upstash/context7",
@@ -1379,7 +1796,10 @@
       "MCP, Grounded RAG & Data"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Look up current library documentation while working with a coding agent.",
+    "section": "Connect tools to agents",
+    "frontPage": true
   },
   {
     "name": "vaaraio/vaara",
@@ -1388,7 +1808,10 @@
       "Agent Governance & Security"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Evaluate agent tool calls against a policy and record the decisions.",
+    "section": "Review agent actions",
+    "frontPage": false
   },
   {
     "name": "vectordotdev/vector",
@@ -1397,7 +1820,10 @@
       "Infra, Observability & Edge"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Collect, transform and route logs and other observability events.",
+    "section": "Operate services",
+    "frontPage": true
   },
   {
     "name": "vercel-labs/agent-browser",
@@ -1406,7 +1832,10 @@
       "Coding Agents & Harnesses"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Control browser interactions from an agent-facing command line.",
+    "section": "Build and test software",
+    "frontPage": false
   },
   {
     "name": "vllm-project/vllm",
@@ -1415,7 +1844,10 @@
       "LLM Gateways & Inference"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Serve language models through a dedicated inference engine.",
+    "section": "Run and compare models",
+    "frontPage": true
   },
   {
     "name": "warpdotdev/warp",
@@ -1424,6 +1856,9 @@
       "OSINT, Recon & Dev Craft"
     ],
     "source": "Stars",
-    "studio": false
+    "studio": false,
+    "summary": "Work with a coding assistant inside a terminal-based development environment.",
+    "section": "Build and test software",
+    "frontPage": false
   }
 ]
