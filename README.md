@@ -5,6 +5,8 @@
 </picture>
 </h1>
 
+**[Open the live catalog on GitHub Pages](https://sipyourdrink-ltd.github.io/awesome-misfit-machines/)**
+
 An independent field guide from **Sip Your Drink** for people who build software, check AI systems and run internet radio. Choose a task to compare projects. **Studio** marks work by chernistry or sipyourdrink-ltd.
 
 [Browse all 145 projects](INDEX.md) · [Save the searchable HTML edition](https://github.com/sipyourdrink-ltd/awesome-misfit-machines/raw/refs/heads/main/index.html) · [Use the JSON data](catalog.json)
