@@ -85,6 +85,7 @@
     aside article p { margin-top: .25rem; }
     .bottom { justify-content: space-between; border-top: 1px solid var(--edge); margin: 1rem 0; padding: 1rem 0; }
     .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    #toggle-filters { display: none; }
     @media (max-width: 900px) {
       fieldset { grid-template-columns: 1fr 1fr auto; }
       .search { grid-column: span 2; }
@@ -98,7 +99,9 @@
       nav { gap: .8rem; }
       .cover { grid-template-columns: 32px 1fr; margin: 1rem 0 1.5rem; }
       .spine svg { width: 100%; }
-      h1 { font-size: 2.5rem; }
+      h1 { font-size: 2rem; }
+      #toggle-filters { display: block; }
+      form[data-expanded="false"] .advanced { display: none; }
       .cover-copy { padding-left: .8rem; }
       .section-heading { gap: .35rem; }
       fieldset { grid-template-columns: 1fr 1fr; }
@@ -124,7 +127,7 @@
       </div>
       <div class="cover-copy">
         <h1>Awesome Misfit Machines</h1>
-        <p>A directory of tools for building software, checking AI systems and running internet radio. Choose a task to find a project you can use.</p>
+        <p>A directory of tools for building software, checking AI systems and running internet radio.</p>
         <div class="rule" aria-hidden="true"></div>
       </div>
     </div>
@@ -135,13 +138,14 @@
         <h2 id="directory" tabindex="-1">Project directory</h2>
         <p class="count" id="count" role="status">145 projects</p>
       </div>
-      <form id="filters" hidden role="search" aria-label="Filter projects">
+      <form id="filters" data-expanded="false" hidden role="search" aria-label="Filter projects">
         <fieldset>
           <legend class="sr-only">Filter projects</legend>
           <div class="field search"><label for="query">Search projects</label><input id="query" type="search" aria-label="Search projects" placeholder="Name, use or topic"></div>
-          <div class="field task"><label for="task">Task</label><select id="task"><option value="">All tasks</option><option>Build and test software</option><option>Connect tools to agents</option><option>Find and check data</option><option>Make radio and explore recordings</option><option>Monitor a service</option><option>Operate services</option><option>Organize work and find people</option><option>Prepare a search corpus</option><option>Record a terminal demo</option><option>Review agent actions</option><option>Review an agent run</option><option>Run a radio station</option><option>Run and compare models</option><option>Test a browser flow</option></select></div>
-          <div class="field topic"><label for="topic">Topic</label><select id="topic"><option value="">All topics</option><option>AI Agent Protocols &amp; Tooling</option><option>Agent Governance &amp; Security</option><option>Architecture &amp; Developer Tools</option><option>Careers &amp; Networking</option><option>Coding Agents &amp; Harnesses</option><option>Infra, Observability &amp; Edge</option><option>LLM Gateways &amp; Inference</option><option>MCP, Grounded RAG &amp; Data</option><option>Media</option><option>OSINT, Recon &amp; Dev Craft</option></select></div>
-          <div class="field scope"><label for="collection">Collection</label><select id="collection"><option value="">All projects</option><option value="frontPage">Front page</option><option value="evidence">Evidence notes</option><option value="lab">Lab notes</option><option value="studio">Studio</option></select></div>
+          <button type="button" id="toggle-filters" aria-expanded="false">Show filters</button>
+          <div class="field task advanced"><label for="task">Task</label><select id="task"><option value="">All tasks</option><option>Build and test software</option><option>Connect tools to agents</option><option>Find and check data</option><option>Make radio and explore recordings</option><option>Monitor a service</option><option>Operate services</option><option>Organize work and find people</option><option>Prepare a search corpus</option><option>Record a terminal demo</option><option>Review agent actions</option><option>Review an agent run</option><option>Run a radio station</option><option>Run and compare models</option><option>Test a browser flow</option></select></div>
+          <div class="field topic advanced"><label for="topic">Topic</label><select id="topic"><option value="">All topics</option><option>AI Agent Protocols &amp; Tooling</option><option>Agent Governance &amp; Security</option><option>Architecture &amp; Developer Tools</option><option>Careers &amp; Networking</option><option>Coding Agents &amp; Harnesses</option><option>Infra, Observability &amp; Edge</option><option>LLM Gateways &amp; Inference</option><option>MCP, Grounded RAG &amp; Data</option><option>Media</option><option>OSINT, Recon &amp; Dev Craft</option></select></div>
+          <div class="field scope advanced"><label for="collection">Collection</label><select id="collection"><option value="">All projects</option><option value="frontPage">Front page</option><option value="evidence">Evidence notes</option><option value="lab">Lab notes</option><option value="studio">Studio</option></select></div>
           <button type="reset" id="reset">Clear filters</button>
         </fieldset>
       </form>
@@ -2236,6 +2240,13 @@
       empty.hidden = total > 0;
       reset.disabled = !query.value && !task.value && !topic.value && !collection.value;
     }
+    const filterToggle = document.getElementById("toggle-filters");
+    filterToggle.addEventListener("click", () => {
+      const expanded = form.dataset.expanded !== "true";
+      form.dataset.expanded = String(expanded);
+      filterToggle.setAttribute("aria-expanded", String(expanded));
+      filterToggle.textContent = expanded ? "Hide filters" : "Show filters";
+    });
     form.hidden = false;
     form.addEventListener("input", applyFilters);
     form.addEventListener("submit", event => event.preventDefault());
