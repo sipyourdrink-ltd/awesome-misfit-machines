@@ -9,7 +9,9 @@
 
 An independent field guide from **Sip Your Drink** for people who build software, check AI systems and run internet radio. Choose a task to compare projects. **Studio** marks work by chernistry or sipyourdrink-ltd.
 
-[Browse all 145 projects](INDEX.md) · [Save the searchable HTML edition](https://github.com/sipyourdrink-ltd/awesome-misfit-machines/raw/refs/heads/main/index.html) · [Use the JSON data](catalog.json)
+[Browse the editorial snapshot (145 projects)](INDEX.md) · [Save the offline snapshot](https://github.com/sipyourdrink-ltd/awesome-misfit-machines/raw/refs/heads/main/index.html) · [Live catalog data](https://sipyourdrink-ltd.github.io/awesome-misfit-machines/catalog.json) · [Snapshot data](catalog.json)
+
+The live catalog refreshes daily from the public stars of `chernistry` and eligible public repositories owned by `chernistry` or `sipyourdrink-ltd`. Automatic additions are grouped by topic, identified as metadata-only and available through the **Automatic additions** filter. The checked-in editorial snapshot, front-page picks and evidence notes remain under editorial review. The live page and its JSON data reflect the most recent successful refresh.
 
 Read the [workflow recovery case](#what-survives-when-a-workflow-stops-halfway) or jump to the [12 field notes](#field-notes) for starting requirements and limitations.
 
