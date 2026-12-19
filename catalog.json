@@ -1,0 +1,1429 @@
+[
+  {
+    "name": "137137137/OpenDisk",
+    "url": "https://github.com/137137137/OpenDisk",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "agent-passport-system/agent-passport-system",
+    "url": "https://github.com/agent-passport-system/agent-passport-system",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "agentrust-io/awesome-ai-governance",
+    "url": "https://github.com/agentrust-io/awesome-ai-governance",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "agentrust-io/ca2a",
+    "url": "https://github.com/agentrust-io/ca2a",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "agentrust-io/trace-spec",
+    "url": "https://github.com/agentrust-io/trace-spec",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "AgentWorkforce/relay",
+    "url": "https://github.com/AgentWorkforce/relay",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "AIAnytime/Awesome-MCP-Servers",
+    "url": "https://github.com/AIAnytime/Awesome-MCP-Servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "airbnb/skipper",
+    "url": "https://github.com/airbnb/skipper",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ajayvnkt/agent-vcr",
+    "url": "https://github.com/ajayvnkt/agent-vcr",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "alibaba/open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "andyrewlee/awesome-agent-orchestrators",
+    "url": "https://github.com/andyrewlee/awesome-agent-orchestrators",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "anthropics/claude-code",
+    "url": "https://github.com/anthropics/claude-code",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "anthropics/claude-code-playground",
+    "url": "https://github.com/anthropics/claude-code-playground",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "status": "Unmaintained research preview"
+  },
+  {
+    "name": "apple/container",
+    "url": "https://github.com/apple/container",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "AzuraCast/AzuraCast",
+    "url": "https://github.com/AzuraCast/AzuraCast",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Try station management in a live web demo before budgeting for a self-hosted installation. The demo cannot measure your server capacity.",
+    "evidence": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f#readme",
+    "checks": "https://github.com/AzuraCast/AzuraCast/tree/9c93f17790295af90f5941c8b793aac50205858f/.github/workflows",
+    "license": "AGPL-3.0",
+    "release": null,
+    "updated": "2026-12-18",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "BeehiveInnovations/pal-mcp-server",
+    "url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "BerriAI/litellm",
+    "url": "https://github.com/BerriAI/litellm",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "browser-use/browser-use",
+    "url": "https://github.com/browser-use/browser-use",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "bytedance/deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "caddyserver/caddy",
+    "url": "https://github.com/caddyserver/caddy",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "CarnegieHall/linked-data",
+    "url": "https://github.com/CarnegieHall/linked-data",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "cft0808/edict",
+    "url": "https://github.com/cft0808/edict",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "charmbracelet/vhs",
+    "url": "https://github.com/charmbracelet/vhs",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Record a terminal demo",
+    "note": "Render a repeatable CLI walkthrough from a tape file. The renderer needs FFmpeg on the executable path.",
+    "evidence": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a#readme",
+    "checks": "https://github.com/charmbracelet/vhs/tree/7952ba1889d6a4349a1e70f4d5c2d00d731dad7a/.github/workflows",
+    "license": "MIT",
+    "release": "v2.0.1",
+    "updated": "2026-12-16",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "chernistry/brand-impersonation-detector",
+    "url": "https://github.com/chernistry/brand-impersonation-detector",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "chernistry/coactivity",
+    "url": "https://github.com/chernistry/coactivity",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "chernistry/tigra",
+    "url": "https://github.com/chernistry/tigra",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "chernistry/trilingual-retrieval-bench",
+    "url": "https://github.com/chernistry/trilingual-retrieval-bench",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Prepare a search corpus",
+    "note": "Check Russian, Hebrew and English queries against known answers. Python 3 validates the fixtures, but scoring requires a separate retrieval engine.",
+    "evidence": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1#readme",
+    "checks": "https://github.com/chernistry/trilingual-retrieval-bench/tree/682a4e374622796975feea1ae01ba8f88f34fee1/.github/workflows",
+    "license": "Apache-2.0",
+    "release": null,
+    "updated": "2026-12-18",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "CISOfy/lynis",
+    "url": "https://github.com/CISOfy/lynis",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "cline/cline",
+    "url": "https://github.com/cline/cline",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "codebox/old-time-radio",
+    "url": "https://github.com/codebox/old-time-radio",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ComposioHQ/composio",
+    "url": "https://github.com/ComposioHQ/composio",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "copperheadhq/copperhead",
+    "url": "https://github.com/copperheadhq/copperhead",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "cosai-oasis/ws1-supply-chain",
+    "url": "https://github.com/cosai-oasis/ws1-supply-chain",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "cosai-oasis/ws4-secure-design-agentic-systems",
+    "url": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "D4Vinci/Scrapling",
+    "url": "https://github.com/D4Vinci/Scrapling",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "danielrosehill/Claude-Israel",
+    "url": "https://github.com/danielrosehill/Claude-Israel",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "deepspeedai/DeepSpeed",
+    "url": "https://github.com/deepspeedai/DeepSpeed",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "dehy/heron-broadcaster",
+    "url": "https://github.com/dehy/heron-broadcaster",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Experiment with weekly music rotations and crossfades on Linux using Docker Compose. The maintainers describe it as early development.",
+    "evidence": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7#readme",
+    "checks": "https://github.com/dehy/heron-broadcaster/tree/441786b3bbd7d79a2129448d87af6778d95e5ed7/.github/workflows",
+    "license": "AGPL-3.0",
+    "release": "v0.4.0",
+    "updated": "2026-12-18",
+    "stage": "Experimental",
+    "evidenceLevel": "Lab"
+  },
+  {
+    "name": "docling-project/docling",
+    "url": "https://github.com/docling-project/docling",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Prepare a search corpus",
+    "note": "Convert a PDF to Markdown from the CLI to inspect reading order before indexing. Use Python 3.10 or newer.",
+    "evidence": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7#readme",
+    "checks": "https://github.com/docling-project/docling/tree/c56ff39f95bf10d698fb8d134d70cff0542171a7/.github/workflows",
+    "license": "MIT",
+    "release": "v2.159.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "dpaleka/consistency-forecasting",
+    "url": "https://github.com/dpaleka/consistency-forecasting",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "drduh/macOS-Security-and-Privacy-Guide",
+    "url": "https://github.com/drduh/macOS-Security-and-Privacy-Guide",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "dtcooper/crazyarms",
+    "url": "https://github.com/dtcooper/crazyarms",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "dtcooper/tomato",
+    "url": "https://github.com/dtcooper/tomato",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Test playout at an event with intermittent connectivity. The desktop client supports interruptions and still needs a Django server for setup.",
+    "evidence": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d#readme",
+    "checks": "https://github.com/dtcooper/tomato/tree/bebe9a28d7156f8e020c24708c2e0f00bdaae72d/.github/workflows",
+    "license": "MIT",
+    "release": "v0.14.4",
+    "updated": "2026-09-17",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "dzoey/RecordCheck78",
+    "url": "https://github.com/dzoey/RecordCheck78",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "eugene1g/agent-safehouse",
+    "url": "https://github.com/eugene1g/agent-safehouse",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Eugeny/tabby",
+    "url": "https://github.com/Eugeny/tabby",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "fractaledmind/acidic_job",
+    "url": "https://github.com/fractaledmind/acidic_job",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ggerganov/ggwave",
+    "url": "https://github.com/ggerganov/ggwave",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "github/spec-kit",
+    "url": "https://github.com/github/spec-kit",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "google-gemini/gemini-cli",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "gravitl/netmaker",
+    "url": "https://github.com/gravitl/netmaker",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "GyulyVGC/sniffnet",
+    "url": "https://github.com/GyulyVGC/sniffnet",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "hashicorp/terraform",
+    "url": "https://github.com/hashicorp/terraform",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Helicone/helicone",
+    "url": "https://github.com/Helicone/helicone",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "helrond/staticAid",
+    "url": "https://github.com/helrond/staticAid",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "hiyouga/LlamaFactory",
+    "url": "https://github.com/hiyouga/LlamaFactory",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "huggingface/transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "imran-siddique/Architecting-at-Scale",
+    "url": "https://github.com/imran-siddique/Architecting-at-Scale",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Infisical/infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Itshardtofindagoodname/Tornedo",
+    "url": "https://github.com/Itshardtofindagoodname/Tornedo",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Jtekkk/spun-on-wax",
+    "url": "https://github.com/Jtekkk/spun-on-wax",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "juantoledo/shortwave-atlas",
+    "url": "https://github.com/juantoledo/shortwave-atlas",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "kobomarun/flowlite-mcp-bridge",
+    "url": "https://github.com/kobomarun/flowlite-mcp-bridge",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "kubeshark/kubeshark",
+    "url": "https://github.com/kubeshark/kubeshark",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "langchain-ai/langgraph",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "langfuse/langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "lirantal/awesome-opensource-israel",
+    "url": "https://github.com/lirantal/awesome-opensource-israel",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "louislam/uptime-kuma",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Monitor a service",
+    "note": "Set an HTTP monitor with a notification channel using Docker Compose. A successful response alone cannot verify a checkout.",
+    "evidence": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3#readme",
+    "checks": "https://github.com/louislam/uptime-kuma/tree/40e3957cdcfda5ae4e32750d8f723bfa664123d3/.github/workflows",
+    "license": "MIT",
+    "release": "2.5.13",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "makeplane/plane",
+    "url": "https://github.com/makeplane/plane",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Max070/cellgraph",
+    "url": "https://github.com/Max070/cellgraph",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "mem0ai/mem0",
+    "url": "https://github.com/mem0ai/mem0",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "MengTo/threeui",
+    "url": "https://github.com/MengTo/threeui",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "MicheleNuijten/statcheck-web",
+    "url": "https://github.com/MicheleNuijten/statcheck-web",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "microsoft/markitdown",
+    "url": "https://github.com/microsoft/markitdown",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "microsoft/playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Test a browser flow",
+    "note": "Replay a checkout across Chromium, Firefox and WebKit with one test API. Install the matching browser binaries first.",
+    "evidence": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671#readme",
+    "checks": "https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v1.66.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "milvus-io/milvus",
+    "url": "https://github.com/milvus-io/milvus",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "mlflow/mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "modelcontextprotocol/servers",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "momenbasel/PureMac",
+    "url": "https://github.com/momenbasel/PureMac",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "mudler/LocalAI",
+    "url": "https://github.com/mudler/LocalAI",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "netbirdio/netbird",
+    "url": "https://github.com/netbirdio/netbird",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "nillebco/varda",
+    "url": "https://github.com/nillebco/varda",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "nolabs-ai/nono",
+    "url": "https://github.com/nolabs-ai/nono",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ntsc-rs/ntsc-rs",
+    "url": "https://github.com/ntsc-rs/ntsc-rs",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "omlahore/RemoveMacAI",
+    "url": "https://github.com/omlahore/RemoveMacAI",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "open-webui/open-webui",
+    "url": "https://github.com/open-webui/open-webui",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "openbroadcaster/observer",
+    "url": "https://github.com/openbroadcaster/observer",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "opendatalab/MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "OpenHands/OpenHands",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "openid/aauth",
+    "url": "https://github.com/openid/aauth",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ory/hydra",
+    "url": "https://github.com/ory/hydra",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "OthmanAdi/commit-fm",
+    "url": "https://github.com/OthmanAdi/commit-fm",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "paplessix/cadillac-radio",
+    "url": "https://github.com/paplessix/cadillac-radio",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "pathwaycom/pathway",
+    "url": "https://github.com/pathwaycom/pathway",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Portkey-AI/gateway",
+    "url": "https://github.com/Portkey-AI/gateway",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "PrefectHQ/fastmcp",
+    "url": "https://github.com/PrefectHQ/fastmcp",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "promptfoo/promptfoo",
+    "url": "https://github.com/promptfoo/promptfoo",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "pytorch/pytorch",
+    "url": "https://github.com/pytorch/pytorch",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "ray-project/ray",
+    "url": "https://github.com/ray-project/ray",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "run-llama/llama_index",
+    "url": "https://github.com/run-llama/llama_index",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "savonet/liquidsoap",
+    "url": "https://github.com/savonet/liquidsoap",
+    "topics": [
+      "Media"
+    ],
+    "source": "Research",
+    "studio": false,
+    "task": "Run a radio station",
+    "note": "Compose stream transformations in a script when a preset falls short. Choose a binary for your operating system and check the available operators.",
+    "evidence": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1#readme",
+    "checks": "https://github.com/savonet/liquidsoap/tree/3d4b138b5a7ad8a7960ef7219305976b628d8ea1/.github/workflows",
+    "license": "GPL-2.0",
+    "release": "v2.4.7",
+    "updated": "2026-12-17",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "ScopeBlind/agent-governance-testvectors",
+    "url": "https://github.com/ScopeBlind/agent-governance-testvectors",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "sharkdp/fd",
+    "url": "https://github.com/sharkdp/fd",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "task": "Prepare a search corpus",
+    "note": "Collect files by extension before indexing. Hidden and ignored files are skipped by default.",
+    "evidence": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811#readme",
+    "checks": "https://github.com/sharkdp/fd/tree/d5e53849ce96ee1dd8a9a8daa50942bc820d7811/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v10.5.2",
+    "updated": "2026-12-13",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "SigNoz/signoz",
+    "url": "https://github.com/SigNoz/signoz",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "sipyourdrink-ltd/andantino-community",
+    "url": "https://github.com/sipyourdrink-ltd/andantino-community",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Review an agent run",
+    "note": "Verify a signed receipt after an agent run with the CLI demo. A valid receipt alone cannot establish that the answer was correct.",
+    "evidence": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781#readme",
+    "checks": "https://github.com/sipyourdrink-ltd/bernstein/tree/ba4d6b53bd54ffe3c85a31ab7456a5ad54a4f781/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v4.1.1",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented",
+    "story": "What survives when a workflow stops halfway?",
+    "caseNote": "A fast task appended a line while a slower task was still running. After an interruption and restart, the line appeared twice. Lakshaya Sharma proposed saving each task as it finishes. Chirag Honnyal confirmed the interruption test passed and flagged a remaining risk when a parallel task raises an exception. The PR was open at review time.",
+    "caseEvidence": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372",
+    "caseLevel": "Lab",
+    "review": "https://github.com/sipyourdrink-ltd/bernstein/pull/8372#pullrequestreview-6402760357"
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein-addons",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein-addons",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/bernstein-mcp",
+    "url": "https://github.com/sipyourdrink-ltd/bernstein-mcp",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/ci",
+    "url": "https://github.com/sipyourdrink-ltd/ci",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/hireex",
+    "url": "https://github.com/sipyourdrink-ltd/hireex",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/patefona",
+    "url": "https://github.com/sipyourdrink-ltd/patefona",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": true,
+    "task": "Run a radio station",
+    "note": "Generate a schedule from five fixture tracks using standard Python. This offline check exercises scheduling only.",
+    "evidence": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c#readme",
+    "checks": "https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c/.github/workflows",
+    "license": "Apache-2.0",
+    "release": "v1.1.0",
+    "updated": "2026-12-19",
+    "stage": "Guide",
+    "evidenceLevel": "Documented"
+  },
+  {
+    "name": "sipyourdrink-ltd/regularcv",
+    "url": "https://github.com/sipyourdrink-ltd/regularcv",
+    "topics": [
+      "Careers & Networking"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/roplu",
+    "url": "https://github.com/sipyourdrink-ltd/roplu",
+    "topics": [
+      "Agent Governance & Security",
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/segue",
+    "url": "https://github.com/sipyourdrink-ltd/segue",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "sipyourdrink-ltd/yople",
+    "url": "https://github.com/sipyourdrink-ltd/yople",
+    "topics": [
+      "AI Agent Protocols & Tooling"
+    ],
+    "source": "Stars",
+    "studio": true
+  },
+  {
+    "name": "smol-machines/smolvm",
+    "url": "https://github.com/smol-machines/smolvm",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "SokratisVidros/pg-workflows",
+    "url": "https://github.com/SokratisVidros/pg-workflows",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "standardagents/dmux",
+    "url": "https://github.com/standardagents/dmux",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "strukto-ai/mirage",
+    "url": "https://github.com/strukto-ai/mirage",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "supabase/supabase",
+    "url": "https://github.com/supabase/supabase",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "superdurable/dex",
+    "url": "https://github.com/superdurable/dex",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false,
+    "status": "Source available · reference only",
+    "license": "Sustainable Use 1.0 (core)",
+    "licenseUrl": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/LICENSE",
+    "evidence": "https://github.com/superdurable/dex/blob/17518636c4b8d360d5f44c616f03bc79c1db9a57/README.md#no-replay",
+    "evidenceLevel": "Documented",
+    "story": "What survives when a workflow stops halfway?",
+    "caseNote": "Dex stores each completed step’s result so the workflow can pick up at the next step. The key question is when that result reaches storage."
+  },
+  {
+    "name": "SWE-agent/SWE-agent",
+    "url": "https://github.com/SWE-agent/SWE-agent",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "tauri-apps/tauri",
+    "url": "https://github.com/tauri-apps/tauri",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "TensorBlock/awesome-mcp-servers",
+    "url": "https://github.com/TensorBlock/awesome-mcp-servers",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "tkem/mopidy-internetarchive",
+    "url": "https://github.com/tkem/mopidy-internetarchive",
+    "topics": [
+      "Media"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "tonsky/FiraCode",
+    "url": "https://github.com/tonsky/FiraCode",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "trailofbits/algo",
+    "url": "https://github.com/trailofbits/algo",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "trycua/cua",
+    "url": "https://github.com/trycua/cua",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "umami-software/umami",
+    "url": "https://github.com/umami-software/umami",
+    "topics": [
+      "Architecture & Developer Tools"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "unclecode/crawl4ai",
+    "url": "https://github.com/unclecode/crawl4ai",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "unslothai/unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "upstash/context7",
+    "url": "https://github.com/upstash/context7",
+    "topics": [
+      "MCP, Grounded RAG & Data"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "vaaraio/vaara",
+    "url": "https://github.com/vaaraio/vaara",
+    "topics": [
+      "Agent Governance & Security"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "vectordotdev/vector",
+    "url": "https://github.com/vectordotdev/vector",
+    "topics": [
+      "Infra, Observability & Edge"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "vercel-labs/agent-browser",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "topics": [
+      "Coding Agents & Harnesses"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "topics": [
+      "LLM Gateways & Inference"
+    ],
+    "source": "Stars",
+    "studio": false
+  },
+  {
+    "name": "warpdotdev/warp",
+    "url": "https://github.com/warpdotdev/warp",
+    "topics": [
+      "OSINT, Recon & Dev Craft"
+    ],
+    "source": "Stars",
+    "studio": false
+  }
+]
