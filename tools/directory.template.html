@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Awesome Misfit Machines · Project directory</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --page: #fff;
+      --surface: #f5f7f9;
+      --ink: #1f242b;
+      --muted: #5e646b;
+      --rule: #d5d8db;
+      --edge: #82878c;
+      --spine: #676d74;
+      --tone: #5a6067;
+      --serif: "Source Serif 4", Georgia, serif;
+      --sans: Inter, system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page: #0d1117;
+        --surface: #151a20;
+        --ink: #e4e8ed;
+        --muted: #a5abb4;
+        --rule: #33383f;
+        --edge: #727980;
+      }
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.5 var(--sans); }
+    main, header, footer { width: min(1180px, 90%); margin-inline: auto; }
+    h1, h2, h3, p { margin: 0; }
+    a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover, a:focus-visible { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+    .skip { position: absolute; top: -6rem; padding: .6rem 1rem; background: var(--page); }
+    .skip:focus { top: .5rem; }
+    .masthead, nav, .section-heading, .bottom { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+    .masthead { justify-content: space-between; padding: 1rem 0; border-bottom: 1px solid var(--edge); }
+    .studio-name { font: 600 20px var(--serif); }
+    nav, footer, summary, .caption, .meta, .count, .owner, th { font-size: 14px; }
+    .cover { display: grid; grid-template-columns: minmax(80px, 17%) 1fr; margin: 1.5rem 0 2rem; }
+    .spine { display: grid; place-items: center; background: var(--spine); overflow: hidden; }
+    .spine svg { width: 100%; height: auto; }
+    .cover-copy { padding: .25rem 0 .25rem clamp(1rem, 3vw, 2.75rem); }
+    h1 { font: 400 clamp(2.5rem, 5.3vw, 4.5rem)/1.04 var(--serif); letter-spacing: -.045em; text-wrap: balance; }
+    .cover p { max-width: 58ch; margin: .8rem 0 1rem; text-wrap: pretty; }
+    .rule { height: 6px; border-top: 2px solid var(--spine); border-right: 2px solid var(--spine); }
+    h2 { font: 600 30px/1.2 var(--serif); letter-spacing: -.025em; }
+    h3 { font: 600 20px/1.25 var(--serif); }
+    .section-heading { justify-content: space-between; }
+    .count, .meta, .owner, .caption { color: var(--muted); }
+    .snapshot { margin-top: .5rem; }
+    .count, table { font-variant-numeric: tabular-nums; }
+    form { margin: 1rem 0; }
+    fieldset { border: 0; display: grid; min-width: 0; margin: 0; padding: 0; gap: .75rem; grid-template-columns: 2fr 1.5fr 1.4fr 1fr auto; align-items: end; }
+    .field { min-width: 0; }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: .25rem; }
+    input, select, button { font: inherit; font-size: 16px; color: var(--ink); background: var(--page); border: 1px solid var(--edge); border-radius: 3px; padding: .45rem .65rem; min-height: 44px; }
+    input, select { width: 100%; }
+    input::placeholder { color: var(--muted); opacity: 1; }
+    button, summary { cursor: pointer; }
+    button:hover, button:focus-visible, select:hover, input:hover { border-color: var(--ink); }
+    button:hover, button:active { background: var(--surface); }
+    button:disabled { color: var(--muted); cursor: default; }
+    .directory-group { margin-top: 1.75rem; }
+    .directory-group h3 { padding-bottom: .5rem; border-bottom: 2px solid var(--ink); scroll-margin-block-start: .5rem; }
+    table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+    th, td { text-align: left; vertical-align: top; }
+    th { font-weight: 600; color: var(--muted); background: var(--surface); padding: .45rem .75rem; }
+    th:first-child { width: 32%; }
+    td { padding: .6rem .75rem; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+    td:first-child a { font-weight: 600; }
+    .owner { display: block; }
+    details { margin-top: .45rem; }
+    summary { width: fit-content; text-decoration: underline; text-underline-offset: .2em; }
+    summary:hover { text-decoration-thickness: 2px; }
+    details p { margin: .45rem 0; max-width: 72ch; }
+    .empty { padding: 1.25rem; background: var(--surface); border-left: 3px solid var(--edge); }
+    aside { border-top: 2px solid var(--ink); margin-top: 3rem; padding: 1.2rem 0; }
+    aside > p, aside article { max-width: 72ch; margin-top: .75rem; }
+    aside article p { margin-top: .25rem; }
+    .bottom { justify-content: space-between; border-top: 1px solid var(--edge); margin: 1rem 0; padding: 1rem 0; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    #toggle-filters { display: none; }
+    @media (max-width: 900px) {
+      fieldset { grid-template-columns: 1fr 1fr auto; }
+      .search { grid-column: span 2; }
+      .task { grid-column: 1 / 2; grid-row: 2; }
+      .topic { grid-column: 2 / 3; grid-row: 2; }
+      .scope { grid-column: 3 / 4; grid-row: 1; }
+    }
+    @media (max-width: 600px) {
+      main, header, footer { width: calc(100% - 2rem); }
+      .masthead { gap: .5rem; }
+      nav { gap: .8rem; }
+      .cover { grid-template-columns: 32px 1fr; margin: 1rem 0 1.5rem; }
+      .spine svg { width: 100%; }
+      h1 { font-size: 2rem; }
+      #toggle-filters { display: block; }
+      form[data-expanded="false"] .advanced { display: none; }
+      .cover-copy { padding-left: .8rem; }
+      .section-heading { gap: .35rem; }
+      fieldset { grid-template-columns: 1fr 1fr; }
+      .search, .scope, .task, .topic { grid-column: auto; grid-row: auto; }
+      .search { grid-column: 1 / -1; }
+      th:first-child { width: 39%; }
+      td, th { padding-inline: .35rem; }
+      td { font-size: 14px; }
+      .owner { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header>
+    <div class="masthead">
+      <a class="studio-name" href="https://github.com/sipyourdrink-ltd">Sip Your Drink</a>
+      <nav aria-label="Catalog"><a href="#directory">Directory</a><a href="#field-note">Field note</a></nav>
+    </div>
+    <div class="cover">
+      <div class="spine" aria-hidden="true">
+        <svg viewBox="0 0 320 320" focusable="false" aria-hidden="true"><clipPath id="shelf"><rect x="0" y="0" width="320" height="320"/></clipPath><rect x="0" y="0" width="320" height="320" fill="#676D74"/><g clip-path="url(#shelf)"><g transform="translate(0 0)"><path d="M0 200 H320 M0 224 H320 M0 248 H320 M0 272 H320 M0 296 H320 " stroke="#5A6067" stroke-width="2" fill="none"/></g></g><clipPath id="shelfy"><rect x="-10" y="10" width="60" height="60"/></clipPath><g transform="translate(85.683 49.587) scale(4.247)" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10"><g clip-path="url(#shelfy)"><path d="M1.67 6 L17.5 28 L33.33 6"/></g><path d="M17.5 28 V46"/><path d="M9.585 17 H25.415 L17.5 28 Z" fill="#FFFFFF" stroke="none"/></g></svg>
+      </div>
+      <div class="cover-copy">
+        <h1>Awesome Misfit Machines</h1>
+        <p>A directory of tools for building software, checking AI systems and running internet radio.</p>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="directory">
+      <div class="section-heading">
+        <h2 id="directory" tabindex="-1">Project directory</h2>
+        <p class="count" id="count" role="status">TOTAL_COUNT projects</p>
+      </div>
+      SNAPSHOT_NOTE
+      <form id="filters" data-expanded="false" hidden role="search" aria-label="Filter projects">
+        <fieldset>
+          <legend class="sr-only">Filter projects</legend>
+          <div class="field search"><label for="query">Search projects</label><input id="query" type="search" aria-label="Search projects" placeholder="Name, use or topic"></div>
+          <button type="button" id="toggle-filters" aria-expanded="false">Show filters</button>
+          <div class="field task advanced"><label for="task">Task</label><select id="task"><option value="">All tasks</option>TASK_OPTIONS</select></div>
+          <div class="field topic advanced"><label for="topic">Topic</label><select id="topic"><option value="">All topics</option>TOPIC_OPTIONS</select></div>
+          <div class="field scope advanced"><label for="collection">Collection</label><select id="collection"><option value="">All projects</option><option value="frontPage">Front page</option><option value="automatic">Automatic additions</option><option value="evidence">Evidence notes</option><option value="lab">Lab notes</option><option value="studio">Studio</option></select></div>
+          <button type="reset" id="reset">Clear filters</button>
+        </fieldset>
+      </form>
+      <noscript><p>Use your browser’s Find command to search the directory.</p></noscript>
+      <div id="empty" class="empty" hidden><strong>No matching projects.</strong> Clear a filter or try a broader search.</div>
+      <div id="groups">STATIC_DIRECTORY</div>
+    </section>
+    <aside aria-labelledby="field-note">
+      <h2 id="field-note">What survives when a workflow stops halfway?</h2>
+      FIELD_NOTE
+      <p>To compare recovery behavior, interrupt a disposable workflow after its first write, resume it and count the writes.</p>
+    </aside>
+    <aside aria-labelledby="about">
+      <h2 id="about">About the directory</h2>
+      <p>Studio identifies projects from chernistry or Sip Your Drink. Expand an evidence note to inspect its source and recorded limits. License terms apply separately to each project.</p>
+      <p><strong>Auto-added · metadata only</strong> identifies automatically listed projects from public GitHub stars or public repositories. Their descriptions come from GitHub metadata. Their topic assignments are automatic. An evidence note describes a separate editorial review.</p>
+      <p><strong>Documented</strong> links to a source describing the behavior. <strong>Lab</strong> tracks an experiment or proposal. <strong>Tried</strong> requires a recorded local run with its revision, platform and result.</p>
+    </aside>
+  </main>
+  <footer><div class="bottom"><a href="https://github.com/sipyourdrink-ltd/awesome-misfit-machines">Catalog on GitHub</a><a href="#directory">Back to directory</a></div></footer>
+  <script type="application/json" id="catalog-data">CATALOG_JSON</script>
+  <script>
+    const projects = JSON.parse(document.getElementById("catalog-data").textContent);
+    const form = document.getElementById("filters");
+    const query = document.getElementById("query");
+    const task = document.getElementById("task");
+    const topic = document.getElementById("topic");
+    const collection = document.getElementById("collection");
+    const count = document.getElementById("count");
+    const empty = document.getElementById("empty");
+    const reset = document.getElementById("reset");
+
+    function matchesCollection(project, choice) {
+      if (choice === "lab") return project.evidenceLevel === "Lab" || project.caseLevel === "Lab";
+      return !choice || Boolean(project[choice]);
+    }
+
+    const byName = new Map(projects.map(project => [project.name, project]));
+    const sections = Array.from(document.querySelectorAll(".directory-group"), section => ({
+      section,
+      entries: Array.from(section.querySelectorAll("tr[data-project]"), row => {
+        const project = byName.get(row.dataset.project);
+        const text = [project.name, project.summary, project.section, project.task, project.note,
+          ...project.topics, project.source, project.evidenceLevel, project.story, project.caseNote, project.status,
+          project.license, project.studio ? "studio" : ""].filter(Boolean).join(" ").toLowerCase();
+        return { row, project, text };
+      })
+    }));
+
+    function applyFilters() {
+      const terms = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const { section, entries } of sections) {
+        let visible = 0;
+        for (const { row, project, text } of entries) {
+          const matches = terms.every(term => text.includes(term))
+            && (!task.value || project.section === task.value || project.task === task.value)
+            && (!topic.value || project.topics.includes(topic.value))
+            && matchesCollection(project, collection.value);
+          row.hidden = !matches;
+          if (matches) visible++;
+        }
+        section.hidden = visible === 0;
+        total += visible;
+      }
+      count.textContent = total === projects.length
+        ? total + " projects"
+        : total + " of " + projects.length + " projects";
+      empty.hidden = total > 0;
+      reset.disabled = !query.value && !task.value && !topic.value && !collection.value;
+    }
+    const filterToggle = document.getElementById("toggle-filters");
+    filterToggle.addEventListener("click", () => {
+      const expanded = form.dataset.expanded !== "true";
+      form.dataset.expanded = String(expanded);
+      filterToggle.setAttribute("aria-expanded", String(expanded));
+      filterToggle.textContent = expanded ? "Hide filters" : "Show filters";
+    });
+    form.hidden = false;
+    form.addEventListener("input", applyFilters);
+    form.addEventListener("submit", event => event.preventDefault());
+    form.addEventListener("reset", event => {
+      event.preventDefault();
+      for (const field of [query, task, topic, collection]) field.value = "";
+      applyFilters();
+      query.focus();
+    });
+    window.addEventListener("pageshow", applyFilters);
+    applyFilters();
+  </script>
+</body>
+</html>

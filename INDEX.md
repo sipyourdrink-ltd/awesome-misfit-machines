@@ -2,7 +2,7 @@
 
 [Search the live catalog](https://sipyourdrink-ltd.github.io/awesome-misfit-machines/)
 
-Browse all 145 projects by topic. A project may appear in more than one topic. **Studio** marks projects by chernistry or sipyourdrink-ltd.
+Browse the editorial snapshot of 145 projects by topic. The live catalog above includes eligible automatic additions. A project may appear in more than one topic. **Studio** marks projects by chernistry or sipyourdrink-ltd.
 
 [Browse the task guide](README.md) · [Download the searchable HTML edition](https://github.com/sipyourdrink-ltd/awesome-misfit-machines/raw/refs/heads/main/index.html)
 
