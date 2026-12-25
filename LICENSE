@@ -1,0 +1,21 @@
+Copyright 2026 Alex Chernysh.
+
+Original editorial prose and curatorial expression in README.md, INDEX.md
+and catalog.json (including original summary and section text) are licensed
+under Creative Commons Attribution 4.0 International
+(LICENSES/CC-BY-4.0.txt). Attribute Alex Chernysh and Awesome Misfit Machines,
+link to this repository and the license, and identify changes.
+
+Original software in tools/, tests/ and .github/workflows/ is licensed under
+the Apache License, Version 2.0 (LICENSES/Apache-2.0.txt). Generated index.html
+contains these software and editorial components; generation does not alter
+their respective terms.
+
+The separate rights and notices for studio design and fonts remain in
+assets/NOTICE.md and assets/licenses/. Studio marks identify Sip Your Drink;
+no trademark or endorsement rights are granted.
+
+Names, links, third-party descriptions or quotations and referenced projects
+retain their respective rights. This grant covers only original material
+that the copyright holder may license. It does not relicense any external
+project, third-party source code, logo, illustration or other linked content.
