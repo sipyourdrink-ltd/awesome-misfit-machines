@@ -156,3 +156,7 @@ These entries link to the documentation and workflows at the revisions we review
 **Documented** · [patefona](https://github.com/sipyourdrink-ltd/patefona) · Studio — Generate a schedule from five fixture tracks using standard Python. This offline check exercises scheduling only. [Guide](https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c#readme) · [Workflows](https://github.com/sipyourdrink-ltd/patefona/tree/f4f7b58b0d771cce29e906d9ad3d7333307a293c/.github/workflows) · Apache-2.0
 
 **Documented** · [playwright](https://github.com/microsoft/playwright) — Replay a checkout across Chromium, Firefox and WebKit with one test API. Install the matching browser binaries first. [Guide](https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671#readme) · [Workflows](https://github.com/microsoft/playwright/tree/e9e9edc4517c0c26113861c59b1a0708f7998671/.github/workflows) · Apache-2.0
+
+## License and credits
+
+Original editorial text and catalog curation are [CC-BY-4.0](LICENSES/CC-BY-4.0.txt); original tooling is [Apache-2.0](LICENSES/Apache-2.0.txt). The [scope](LICENSE) preserves third-party rights. Existing [artwork and font notices](assets/NOTICE.md) still apply; linked projects keep their own licenses.
